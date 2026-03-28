@@ -1,0 +1,1102 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRẮC NGHIỆM GIẢI PHẪU KHÍ QUẢN - PHỔI</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .custom-scrollbar::-webkit-scrollbar { width: 6px; }
+        .custom-scrollbar::-webkit-scrollbar-track { background: #f1f1f1; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #60a5fa; border-radius: 10px; }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover { background: #2563eb; }
+        .option-transition { transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1); }
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+    <div id="root"></div>
+
+    <script type="text/babel">
+        const { useState, useEffect, useRef } = React;
+
+        const rawQuizData = `
+CÂU HỎI TRẮC NGHIỆM GIẢI PHẪU
+KHÍ QUẢN – PHẾ QUẢN – PHỔI – MÀNG PHỔI
+TEAMDRCAT
+Tài liệu được biên soạn dựa trên kiến thức chuẩn Y HÀ NỘI
+ 
+Phần I: Giải phẫu Đại thể và Liên quan của Khí quản 
+Câu 1. Cấu trúc nào sau đây tạo nên thành sau của khí quản?
+A. Các vòng sụn hình chữ C
+B. Dây chằng gian sụn
+C. Thành cơ dẹt (cơ khí quản)
+D. Mạc trước khí quản
+Đáp án: C
+Giải thích: Khí quản được cấu tạo bởi 16-20 vòng sụn hình chữ C ở phía trước và hai bên. Phần hở của các vòng sụn này ở phía sau được nối lại bởi một thành cơ trơn dẹt, gọi là cơ khí quản, tạo thành thành sau của khí quản. Thành cơ này tiếp xúc trực tiếp với thực quản nằm ngay sau nó, cho phép thực quản giãn nở khi nuốt thức ăn.
+Câu 2. Chiều dài trung bình và vị trí bắt đầu của khí quản ở người trưởng thành là gì?
+A. 15 cm, bắt đầu từ ngang mức đốt sống cổ 5 (C5)
+B. 10-11 cm, bắt đầu từ ngang mức đốt sống cổ 6 (C6)
+C. 12-13 cm, bắt đầu từ ngang mức đốt sống cổ 7 (C7)
+D. 8-9 cm, bắt đầu từ ngang mức đốt sống ngực 1 (T1)
+Đáp án: B
+Giải thích: Ở người trưởng thành, khí quản là một ống dài khoảng 10-11 cm. Nó bắt đầu từ bờ dưới của sụn nhẫn của thanh quản, tương ứng với ngang mức đốt sống cổ 6 (C6), và kết thúc bằng cách chia đôi thành hai phế quản chính ở ngang mức đốt sống ngực 5 (T5).
+Câu 3. Đặc điểm nào sau đây về khí quản ở trẻ em là ĐÚNG so với người lớn?
+A. Rộng hơn, nằm nông hơn và ít di động hơn.
+B. Đường kính tương đương, nằm sâu hơn và cứng hơn.
+C. Nhỏ hơn, nằm sâu hơn và di động hơn.
+D. Dài hơn, nằm nông hơn và ít di động hơn.
+Đáp án: C
+Giải thích: Khí quản của trẻ em có những đặc điểm khác biệt quan trọng so với người lớn. Nó có đường kính nhỏ hơn, vị trí nằm sâu hơn trong cổ và trung thất, và có tính di động cao hơn. Những đặc điểm này làm cho các thủ thuật như đặt nội khí quản ở trẻ em trở nên khó khăn hơn và cần sự cẩn trọng cao độ.
+Câu 4. Chỗ chẽ đôi của khí quản (carina) thường nằm ở ngang mức đốt sống nào?
+A. Ngực 2 (T2)
+B. Ngực 3 (T3)
+C. Ngực 5 (T5)
+D. Ngực 7 (T7)
+Đáp án: C
+Giải thích: Khí quản đi từ cổ xuống ngực và chia thành phế quản chính phải và trái tại một cấu trúc gọi là cựa khí quản (carina). Vị trí chia đôi này ở người sống, trong thì thở ra bình thường, nằm ở ngang mức bờ trên của đốt sống ngực 5 (T5). Khi hít vào sâu, vị trí này có thể di động xuống thấp hơn, đến ngang mức T6.
+Câu 5. Ở đoạn cổ, cấu trúc nào bắt chéo phía trước các vòng sụn khí quản thứ 2 đến thứ 4?
+A. Cơ ức đòn chũm
+B. Cung tĩnh mạch cảnh
+C. Thùy bên tuyến giáp
+D. Eo tuyến giáp
+Đáp án: D
+Giải thích: Tại đoạn cổ, mặt trước của khí quản có nhiều liên quan quan trọng. Trong đó, eo của tuyến giáp là một mốc giải phẫu hằng định, bắt chéo ngang qua phía trước các vòng sụn khí quản từ thứ 2 đến thứ 4. Đây là một liên quan cực kỳ quan trọng trong phẫu thuật mở khí quản, vì phẫu thuật viên cần phải rạch da và các lớp cân ở trên hoặc dưới eo tuyến giáp, hoặc kẹp và cắt eo tuyến giáp để bộc lộ khí quản.
+Câu 6. Thần kinh thanh quản quặt ngược ở đoạn cổ thường đi lên trong rãnh nào?
+A. Rãnh giữa khí quản và cơ ức giáp
+B. Rãnh giữa khí quản và thực quản
+C. Rãnh giữa thực quản và cột sống
+D. Rãnh giữa khí quản và động mạch cảnh chung
+Đáp án: B
+Giải thích: Thần kinh thanh quản quặt ngược (nhánh của thần kinh lang thang) có đường đi rất đặc trưng và quan trọng về mặt lâm sàng. Sau khi quặt ngược lên (bên trái vòng dưới cung động mạch chủ, bên phải vòng dưới động mạch dưới đòn), cả hai thần kinh này đều đi lên trong hoặc gần rãnh được tạo bởi bờ bên của khí quản và thực quản. Vị trí này làm cho chúng rất dễ bị tổn thương trong các phẫu thuật vùng cổ, đặc biệt là phẫu thuật tuyến giáp, gây ra tình trạng khàn tiếng hoặc mất tiếng.
+Câu 7. Ở trẻ em, một cấu trúc mạch máu lớn nào có thể bắt chéo trước khí quản ở vị trí cao hơn so với người lớn, gây nguy cơ khi mở khí quản?
+A. Tĩnh mạch chủ trên
+B. Cung động mạch chủ
+C. Động mạch cánh tay đầu
+D. Tĩnh mạch cánh tay đầu trái
+Đáp án: C
+Giải thích: Một điểm khác biệt giải phẫu quan trọng ở trẻ em là động mạch cánh tay đầu thường bắt chéo trước khí quản ở vị trí cao hơn so với người lớn, đôi khi ở ngang hoặc trên bờ trên cán ức. Điều này tạo ra một "vùng nguy hiểm" khi thực hiện thủ thuật mở khí quản ở trẻ em, vì có nguy cơ làm tổn thương động mạch lớn này, gây chảy máu ồ ạt và có thể tử vong.
+Câu 8. Tình huống lâm sàng: Một bệnh nhân nam 60 tuổi được phẫu thuật cắt toàn bộ tuyến giáp. Sau mổ, bệnh nhân bị khàn tiếng nặng. Tổn thương cấu trúc nào có khả năng cao nhất gây ra triệu chứng này?
+A. Động mạch giáp dưới
+B. Tĩnh mạch giáp dưới
+C. Thần kinh thanh quản quặt ngược
+D. Cơ ức giáp
+Đáp án: C
+Giải thích: Thần kinh thanh quản quặt ngược chi phối vận động cho hầu hết các cơ nội tại của thanh quản, trừ cơ nhẫn giáp. Nó có liên quan mật thiết với tuyến giáp và đi trong rãnh khí quản - thực quản. Trong phẫu thuật tuyến giáp, thần kinh này rất dễ bị tổn thương do kẹp, cắt hoặc do quá trình bóc tách. Tổn thương thần kinh thanh quản quặt ngược sẽ gây liệt dây thanh âm cùng bên, dẫn đến triệu chứng khàn tiếng hoặc mất tiếng.
+Câu 9. Cấu trúc nào sau đây KHÔNG phải là liên quan trước của khí quản đoạn cổ?
+A. Eo tuyến giáp
+B. Các tĩnh mạch giáp dưới
+C. Thực quản
+D. Cung tĩnh mạch cảnh
+Đáp án: C
+Giải thích: Thực quản là liên quan quan trọng nhất ở phía SAU của khí quản, cả ở đoạn cổ và đoạn ngực. Nó nằm ngay sau thành cơ của khí quản và ngăn cách khí quản với cột sống. Các cấu trúc còn lại đều là liên quan trước: eo tuyến giáp (bắt chéo sụn 2-4), các tĩnh mạch giáp dưới (nằm trong mạc trước khí quản, dưới eo giáp), và cung tĩnh mạch cảnh (bắt chéo trong khoang trên ức).
+Câu 10. Ở trung thất trên, cung động mạch chủ liên quan với khí quản như thế nào?
+A. Nằm ở bên phải khí quản
+B. Nằm ở phía sau khí quản
+C. Nằm ở phía trước và sau đó sang bên trái khí quản
+D. Nằm ở phía trên khí quản
+Đáp án: C
+Giải thích: Trong trung thất trên, cung động mạch chủ là một liên quan giải phẫu cực kỳ quan trọng của khí quản. Nó bắt đầu ở phía trước khí quản, sau đó vòng lên trên và sang bên trái của khí quản trước khi đi xuống để trở thành động mạch chủ xuống. Mối liên quan này giải thích tại sao các bệnh lý của cung động mạch chủ (như phình mạch) có thể chèn ép vào khí quản gây khó thở.
+Câu 11. Cấu trúc nào sau đây là liên quan bên PHẢI của khí quản đoạn ngực?
+A. Động mạch cảnh chung trái
+B. Cung động mạch chủ
+C. Tĩnh mạch đơn
+D. Thần kinh thanh quản quặt ngược trái
+Đáp án: C
+Giải thích: Ở đoạn ngực, khí quản liên quan với các cấu trúc khác nhau ở hai bên. Bên phải, các liên quan bao gồm phổi và màng phổi phải, tĩnh mạch cánh tay đầu phải, tĩnh mạch chủ trên, thần kinh lang thang phải (thần kinh X) và cung tĩnh mạch đơn (vòng qua phía trên phế quản chính phải). Các lựa chọn còn lại đều là liên quan bên trái của khí quản.
+Câu 12. Thần kinh thanh quản quặt ngược trái có đường đi liên quan mật thiết với cấu trúc nào trong ngực trước khi đi vào rãnh khí quản-thực quản?
+A. Tĩnh mạch chủ trên
+B. Cung tĩnh mạch đơn
+C. Cung động mạch chủ
+D. Thân động mạch phổi
+Đáp án: C
+Giải thích: Thần kinh thanh quản quặt ngược trái có đường đi dài hơn và phức tạp hơn bên phải. Nó tách ra từ thần kinh lang thang trái, vòng xuống dưới và ra sau cung động mạch chủ, sau đó đi lên trong rãnh giữa khí quản và thực quản. Mối liên quan chặt chẽ với cung động mạch chủ khiến nó có thể bị chèn ép bởi các khối u hoặc phình mạch ở vùng này, gây ra hội chứng Ortner (khàn tiếng do liệt dây thanh trái).
+Câu 13. Tình huống lâm sàng: Một bệnh nhân được chẩn đoán phình cung động mạch chủ trên phim CT ngực. Bệnh nhân có thể biểu hiện triệu chứng nào sau đây do chèn ép vào khí quản và các cấu trúc thần kinh lân cận?
+A. Khó nuốt và đau vai phải
+B. Khó thở và khàn tiếng
+C. Ho ra máu và yếu chi trên bên phải
+D. Đau ngực và phù tay trái
+Đáp án: B
+Giải thích: Phình cung động mạch chủ có thể gây chèn ép vào các cấu trúc lân cận. Chèn ép vào khí quản (nằm ngay sau cung ĐMC) gây khó thở, thở rít. Chèn ép vào thần kinh thanh quản quặt ngược trái (vòng dưới cung ĐMC) gây liệt dây thanh trái và dẫn đến khàn tiếng. Đây là bộ đôi triệu chứng kinh điển của các tổn thương chèn ép tại vị trí này.
+Câu 14. Nguồn cấp máu chính cho đoạn cổ của khí quản đến từ các nhánh của động mạch nào?
+A. Động mạch cảnh chung
+B. Động mạch dưới đòn
+C. Động mạch giáp trên
+D. Động mạch giáp dưới
+Đáp án: D
+Giải thích: Khí quản được cấp máu bởi hai nguồn chính. Phần trên, bao gồm cả đoạn cổ, nhận máu chủ yếu từ các nhánh của động mạch giáp dưới (một nhánh của thân giáp-cổ từ động mạch dưới đòn). Phần dưới, ở đoạn ngực, nhận máu từ các nhánh của động mạch phế quản. Các nhánh này nối với nhau tạo thành một mạng lưới mạch máu liên tục dọc theo khí quản.
+Câu 15. Bạch huyết từ khí quản chủ yếu đổ về nhóm hạch nào?
+A. Hạch nách
+B. Hạch cổ sâu
+C. Hạch trước khí quản và cạnh khí quản
+D. Hạch trung thất sau
+Đáp án: C
+Giải thích: Hệ thống bạch huyết của khí quản đi theo đường dẫn khí. Các mạch bạch huyết từ niêm mạc và thành khí quản sẽ tập trung và đổ về các hạch bạch huyết nằm ngay cạnh nó, bao gồm các hạch trước khí quản (pretracheal) và cạnh khí quản (paratracheal). Các hạch này sau đó sẽ dẫn lưu lên các hạch cổ sâu hoặc xuống các hạch trung thất.
+ 
+Phần II: Cây Phế quản - Phân chia và Đặc điểm Lâm sàng 
+Câu 16. So với phế quản chính trái, phế quản chính phải có đặc điểm nào sau đây?
+A. Dài hơn, hẹp hơn và dốc hơn
+B. Ngắn hơn, rộng hơn và dốc hơn
+C. Ngắn hơn, hẹp hơn và đi ngang hơn
+D. Dài hơn, rộng hơn và đi ngang hơn
+Đáp án: B
+Giải thích: Có sự khác biệt rõ rệt về mặt giải phẫu giữa hai phế quản chính. Phế quản chính phải ngắn hơn (khoảng 2.5 cm so với 5 cm của bên trái), có đường kính lớn hơn, và chạy theo hướng gần như thẳng đứng (dốc hơn) so với phế quản chính trái vốn đi ngang hơn. Những đặc điểm này là yếu tố giải phẫu quan trọng giải thích tại sao dị vật đường thở thường có xu hướng rơi vào phổi phải.
+Câu 17. Tại sao dị vật đường thở (ví dụ: hạt lạc, viên bi) thường rơi vào phế quản chính phải hơn là phế quản chính trái?
+A. Vì phế quản chính phải được cấp máu nhiều hơn.
+B. Vì phế quản chính phải có niêm mạc trơn hơn.
+C. Vì phế quản chính phải rộng hơn, ngắn hơn và dốc hơn.
+D. Vì phế quản chính phải nằm gần thực quản hơn.
+Đáp án: C
+Giải thích: Hướng đi của dị vật đường thở sau khi qua cựa khí quản (carina) chủ yếu bị chi phối bởi đặc điểm giải phẫu. Phế quản chính phải là đường đi "tự nhiên" hơn cho dị vật vì nó rộng hơn, ngắn hơn và có hướng đi gần như thẳng đứng, là sự tiếp nối trực tiếp hơn của khí quản so với phế quản chính trái vốn hẹp và đi ngang hơn. Đây là một nguyên tắc lâm sàng cơ bản trong cấp cứu nhi khoa và nội soi phế quản.
+Câu 18. Cung tĩnh mạch đơn vòng qua phía trên cấu trúc nào để đổ vào tĩnh mạch chủ trên?
+A. Phế quản chính trái
+B. Phế quản chính phải
+C. Cung động mạch chủ
+D. Thân động mạch phổi
+Đáp án: B
+Giải thích: Cung tĩnh mạch đơn là một liên quan quan trọng ở rốn phổi phải. Nó chạy từ sau ra trước, vòng qua phía trên của phế quản chính phải để đổ vào mặt sau của tĩnh mạch chủ trên. Hình ảnh cung tĩnh mạch đơn là một mốc giải phẫu quan trọng trên phim X-quang và CT ngực.
+Câu 19. Phế quản chính trái đi sang trái và bắt chéo phía trước các cấu trúc nào sau đây?
+A. Tĩnh mạch chủ trên và tĩnh mạch đơn
+B. Động mạch phổi phải và tĩnh mạch phổi phải
+C. Thực quản, ống ngực và động mạch chủ xuống
+D. Tĩnh mạch cánh tay đầu phải và thân cánh tay đầu
+Đáp án: C
+Giải thích: Phế quản chính trái có đường đi dài hơn và phức tạp hơn bên phải. Nó đi sang trái, dưới cung động mạch chủ và bắt chéo ngay phía trước của các cấu trúc nằm ở trung thất sau, bao gồm thực quản, ống ngực và động mạch chủ xuống. Động mạch phổi trái lúc đầu nằm trước, sau đó đi lên trên phế quản chính trái.
+Câu 20. Tình huống lâm sàng: Một em bé 3 tuổi đột ngột ho sặc sụa, khó thở và tím tái sau khi ăn lạc. Nghe phổi thấy rì rào phế nang giảm rõ rệt ở bên phải. Chẩn đoán có khả năng nhất là gì?
+A. Tràn khí màng phổi phải
+B. Viêm phổi thùy phải
+C. Dị vật đường thở ở phế quản chính phải
+D. Hen phế quản cấp
+Đáp án: C
+Giải thích: Bệnh cảnh khởi phát đột ngột sau khi ăn ở trẻ nhỏ, với các triệu chứng hô hấp cấp tính (ho sặc sụa, khó thở, tím tái) và khám thực thể thấy dấu hiệu tắc nghẽn một bên phổi (rì rào phế nang giảm) là rất điển hình cho hóc dị vật đường thở. Do đặc điểm giải phẫu của phế quản chính phải (rộng, ngắn, dốc), dị vật có xu hướng rơi vào bên phải. Đây là một cấp cứu y khoa cần được xử trí ngay lập tức bằng nội soi phế quản để gắp dị vật.
+Câu 21. Phế quản thùy trên phải tách ra từ phế quản chính phải và chia thành bao nhiêu phế quản phân thùy?
+A. 2 (đỉnh, trước)
+B. 3 (đỉnh, sau, trước)
+C. 2 (bên, giữa)
+D. 2 (lưỡi trên, lưỡi dưới)
+Đáp án: B
+Giải thích: Phế quản thùy trên phải là nhánh đầu tiên tách ra từ phế quản chính phải. Nó chạy lên trên và ra ngoài, sau đó chia thành ba phế quản phân thùy tương ứng với ba phân thùy của thùy trên phổi phải: phế quản phân thùy đỉnh (I), phế quản phân thùy sau (II), và phế quản phân thùy trước (III).
+Câu 22. Phế quản thùy giữa phải chia thành hai phế quản phân thùy nào?
+A. Đỉnh và sau
+B. Trước và sau
+C. Bên và giữa
+D. Đáy trước và đáy bên
+Đáp án: C
+Giải thích: Phế quản thùy giữa phải tách ra từ mặt trước của phế quản trung gian (phần của phế quản chính phải sau khi đã cho nhánh thùy trên). Nó chạy về phía trước bên và chia thành hai nhánh: phế quản phân thùy bên (ngoài) (IV) và phế quản phân thùy giữa (trong) (V), tương ứng với hai phân thùy của thùy giữa.
+Câu 23. Nhánh đầu tiên và cao nhất tách ra từ phế quản thùy dưới (cả hai bên) là gì?
+A. Phế quản phân thùy đáy trước
+B. Phế quản phân thùy đáy giữa
+C. Phế quản phân thùy trên (đỉnh)
+D. Phế quản phân thùy đáy sau
+Đáp án: C
+Giải thích: Một quy luật giải phẫu quan trọng là ở cả hai phổi, nhánh đầu tiên và nằm ở vị trí cao nhất tách ra từ phế quản thùy dưới là phế quản phân thùy trên (phân thùy VI), còn được gọi là phế quản phân thùy đỉnh của thùy dưới. Nhánh này chạy ra sau để thông khí cho phần đỉnh của thùy dưới. Đây là vị trí thường gặp của viêm phổi hít ở bệnh nhân nằm ngửa.
+Câu 24. Cấu trúc nào ở phổi trái được xem là tương đồng với thùy giữa của phổi phải?
+A. Phân thùy đỉnh của thùy trên
+B. Phân thùy sau của thùy trên
+C. Vùng lưỡi của thùy trên
+D. Phân thùy trên của thùy dưới
+Đáp án: C
+Giải thích: Phổi trái không có thùy giữa. Thay vào đó, phần dưới của thùy trên trái có một cấu trúc hình lưỡi, gọi là lưỡi. Về mặt phôi thai học và phân chia phế quản, vùng lưỡi này được xem là tương đồng với thùy giữa của phổi phải. Phế quản lưỡi chia thành hai phế quản phân thùy: lưỡi trên (IV) và lưỡi dưới (V).
+Câu 25. Phế quản thùy trên trái thường chia thành hai phần chính, đó là:
+A. Phần trên (cho các phân thùy đỉnh-sau, trước) và phần dưới (phế quản lưỡi)
+B. Phần trước (cho phân thùy trước) và phần sau (cho phân thùy đỉnh-sau)
+C. Phần đỉnh (cho phân thùy đỉnh) và phần đáy (cho các phân thùy còn lại)
+D. Phần trong (cho phân thùy lưỡi) và phần ngoài (cho các phân thùy khác)
+Đáp án: A
+Giải thích: Phế quản thùy trên trái có cách phân chia đặc trưng. Nó sớm chia thành hai nhánh lớn: một phần trên tiếp tục chia thành phế quản phân thùy đỉnh-sau (I+II) và phế quản phân thùy trước (III); và một phần dưới hay còn gọi là phế quản lưỡi, chia thành phế quản lưỡi trên (IV) và lưỡi dưới (V).
+Câu 26. Phế quản phân thùy đỉnh-sau là một đặc điểm của cây phế quản bên nào?
+A. Phổi phải
+B. Phổi trái
+C. Cả hai phổi
+D. Không phổi nào
+Đáp án: B
+Giải thích: Ở phổi phải, phế quản phân thùy đỉnh (I) và phế quản phân thùy sau (II) của thùy trên thường tách ra riêng biệt. Ngược lại, ở phổi trái, hai phế quản này thường có một thân chung ngắn gọi là phế quản phân thùy đỉnh-sau (I+II) trước khi chia thành các nhánh đỉnh và sau. Đây là một đặc điểm phân biệt quan trọng.
+Câu 27. Tình huống lâm sàng: Một bệnh nhân nằm liệt giường lâu ngày bị viêm phổi hít. Dựa vào giải phẫu và tác động của trọng lực, tổn thương viêm có khả năng cao nhất nằm ở phân thùy nào?
+A. Phân thùy trước của thùy trên phải
+B. Phân thùy giữa của thùy giữa phải
+C. Phân thùy trên (đỉnh) của thùy dưới phải
+D. Phân thùy lưỡi dưới của thùy trên trái
+Đáp án: C
+Giải thích: Khi một người ở tư thế nằm ngửa, các chất dịch từ hầu họng khi bị hít vào sẽ theo trọng lực đi vào đường thở. Do phế quản chính phải dốc hơn, dịch sẽ ưu tiên vào phổi phải. Nhánh phế quản đầu tiên hướng ra sau ở tư thế nằm là phế quản phân thùy trên (phân thùy VI) của thùy dưới. Do đó, đây là vị trí phổ biến nhất của áp-xe phổi và viêm phổi do hít sặc ở bệnh nhân nằm liệt giường.
+Câu 28. Động mạch phế quản, có vai trò nuôi dưỡng mô phổi, thường xuất phát từ đâu?
+A. Động mạch phổi
+B. Động mạch chủ ngực
+C. Động mạch dưới đòn
+D. Động mạch gian sườn trên cùng
+Đáp án: B
+Giải thích: Phổi có hệ thống cấp máu kép. Tuần hoàn chức năng (trao đổi khí) là của động mạch phổi. Tuần hoàn nuôi dưỡng (cấp máu cho thành phế quản, mô liên kết) là của các động mạch phế quản. Các động mạch phế quản là các nhánh nhỏ, áp lực cao, thường xuất phát trực tiếp từ động mạch chủ ngực. Bên trái thường có hai động mạch, bên phải thường có một động mạch (có thể xuất phát từ động mạch gian sườn sau).
+Câu 29. Các tĩnh mạch phế quản nông dẫn lưu máu từ các phế quản ngoài phổi và màng phổi tạng, cuối cùng đổ về đâu ở bên phải?
+A. Tĩnh mạch phổi trên phải
+B. Tĩnh mạch chủ trên
+C. Tĩnh mạch đơn
+D. Tâm nhĩ phải
+Đáp án: C
+Giải thích: Máu từ các tĩnh mạch phế quản được dẫn lưu theo hai hệ thống. Hệ thống sâu đổ vào tĩnh mạch phổi (góp phần tạo shunt sinh lý). Hệ thống nông, dẫn lưu cho các cấu trúc ngoài nhu mô phổi, sẽ đổ về tuần hoàn hệ thống. Ở bên phải, các tĩnh mạch phế quản nông đổ vào tĩnh mạch đơn. Ở bên trái, chúng đổ vào tĩnh mạch bán đơn phụ hoặc tĩnh mạch gian sườn trên trái.
+Câu 30. Kích thích hệ thần kinh đối giao cảm (thần kinh lang thang) lên cây phế quản gây ra tác dụng gì?
+A. Co phế quản, giảm tiết dịch, co mạch
+B. Giãn phế quản, tăng tiết dịch, giãn mạch
+C. Co phế quản, tăng tiết dịch, giãn mạch
+D. Giãn phế quản, giảm tiết dịch, co mạch
+Đáp án: C
+Giải thích: Hệ thần kinh tự chủ đóng vai trò quan trọng trong việc điều hòa đường kính đường thở và sự tiết dịch. Hệ đối giao cảm (thông qua thần kinh lang thang - X) khi bị kích thích sẽ gây ra co thắt cơ trơn phế quản (co phế quản), tăng tiết dịch từ các tuyến dưới niêm mạc (tiết niêm dịch), và gây giãn mạch phế quản. Đây là cơ chế sinh lý bệnh của cơn hen phế quản, và là mục tiêu tác động của các thuốc kháng cholinergic.
+Câu 31. Một phế quản khí quản là một biến thể giải phẫu, trong đó một phế quản tách ra trực tiếp từ khí quản thay vì từ phế quản chính. Nó thường xuất hiện ở bên nào và đi tới thùy nào?
+A. Bên trái, đi tới thùy trên
+B. Bên trái, đi tới thùy dưới
+C. Bên phải, đi tới thùy trên
+D. Bên phải, đi tới thùy giữa
+Đáp án: C
+Giải thích: Phế quản khí quản là một bất thường bẩm sinh tương đối hiếm gặp, trong đó một phế quản (thường là phế quản cho thùy trên) tách ra từ thành bên của khí quản, phía trên cựa khí quản. Biến thể này hầu như luôn xảy ra ở bên phải. Việc nhận biết nó rất quan trọng khi đặt nội khí quản, vì ống nội khí quản có thể vô tình đi vào phế quản này gây xẹp phổi phải, hoặc đầu ống có thể nằm trên nó gây tắc nghẽn thông khí cho thùy trên phải.
+Câu 32. Phế quản trung gian là một đoạn của cây phế quản ở bên nào?
+A. Phổi phải, nằm giữa chỗ chia của phế quản thùy trên và phế quản thùy giữa/dưới.
+B. Phổi trái, nằm giữa chỗ chia của phế quản thùy trên và phế quản thùy dưới.
+C. Cả hai phổi, là đoạn nối giữa phế quản chính và phế quản thùy.
+D. Không tồn tại trong giải phẫu người bình thường.
+Đáp án: A
+Giải thích: Phế quản trung gian là một thuật ngữ giải phẫu chỉ có ở phổi phải. Nó là đoạn tiếp nối của phế quản chính phải sau khi đã cho ra nhánh phế quản thùy trên. Từ phế quản trung gian này mới tách ra các nhánh cho thùy giữa và thùy dưới. Phổi trái không có cấu trúc này vì phế quản chính trái chia trực tiếp thành phế quản thùy trên và thùy dưới.
+Câu 33. Sự thông nối giữa động mạch phế quản và động mạch phổi xảy ra ở đâu?
+A. Tại rốn phổi
+B. Ở thành của các phế quản lớn
+C. Ở thành của các tiểu phế quản nhỏ và ở màng phổi tạng
+D. Không có sự thông nối giữa hai hệ thống này
+Đáp án: C
+Giải thích: Mặc dù là hai hệ thống tuần hoàn riêng biệt, có sự thông nối giữa tuần hoàn phế quản và tuần hoàn phổi. Các điểm nối này tồn tại ở mức độ vi tuần hoàn, cụ thể là ở thành của các phế quản nhỏ và tiểu phế quản hô hấp, cũng như trong các đám rối mao mạch dưới màng phổi tạng. Một phần máu từ động mạch phế quản sau khi nuôi dưỡng mô sẽ không trở về theo tĩnh mạch phế quản mà đổ vào các nhánh của tĩnh mạch phổi, tạo ra một shunt sinh lý nhỏ.
+Câu 34. Tình huống lâm sàng: Khi nội soi phế quản, bác sĩ quan sát thấy cựa khí quản (carina). Cấu trúc này có đặc điểm bình thường là gì?
+A. Một gờ tròn, dày, nằm ngang
+B. Một cựa sắc, nằm dọc theo đường giữa
+C. Một vách ngăn mỏng, di động theo nhịp thở
+D. Một gờ cùn, nằm lệch sang trái
+Đáp án: B
+Giải thích: Cựa khí quản (carina) là một gờ sụn hình lưỡi liềm sắc nét nằm ở vị trí ngã ba, nơi khí quản chia thành hai phế quản chính. Trên hình ảnh nội soi, nó hiện ra như một sống dao thẳng đứng ở đường giữa, phân chia luồng không khí. Bất kỳ sự thay đổi nào về hình dạng của cựa khí quản, như tù đi, dày lên, hoặc bị cố định, đều là dấu hiệu gợi ý có sự xâm lấn hoặc chèn ép từ bên ngoài, thường là do các hạch bạch huyết dưới cựa bị phì đại do ung thư hoặc viêm.
+Câu 35. Đơn vị cấu trúc và chức năng nhỏ nhất của phổi có thể được cắt bỏ về mặt phẫu thuật mà không làm ảnh hưởng đáng kể đến các phần còn lại là gì?
+A. Phế nang
+B. Tiểu thùy phổi bậc hai
+C. Phân thùy phế quản - phổi
+D. Thùy phổi
+Đáp án: C
+Giải thích: Phân thùy phế quản - phổi là một đơn vị phổi độc lập về mặt giải phẫu và chức năng. Mỗi phân thùy có phế quản phân thùy, nhánh động mạch phổi và thần kinh riêng đi vào trung tâm. Nó được bao bọc bởi các vách mô liên kết, trong đó có các nhánh của tĩnh mạch phổi. Sự sắp xếp này cho phép các nhà phẫu thuật lồng ngực có thể cắt bỏ một phân thùy bị bệnh (ví dụ do ung thư giai đoạn sớm, giãn phế quản khu trú) mà vẫn bảo tồn được chức năng của các phân thùy lành lân cận.
+ 
+Phần III: Hình thể ngoài, Các thùy và Khe của Phổi 
+Câu 36. Đỉnh phổi nhô lên trên lỗ trên lồng ngực vào nền cổ, vị trí cao nhất của nó so với xương đòn là:
+A. Ngang mức đầu trong xương đòn
+B. Dưới đầu trong xương đòn 2.5 cm
+C. Trên đầu trong xương đòn 2.5 cm
+D. Ngang mức 1/3 giữa xương đòn
+Đáp án: C
+Giải thích: Đỉnh phổi có hình vòm tròn và không nằm hoàn toàn trong lồng ngực. Nó nhô lên qua lỗ trên lồng ngực vào vùng nền cổ. Điểm cao nhất của đỉnh phổi nằm ở vị trí khoảng 2.5 cm phía trên đầu trong của xương đòn. Do đó, các tổn thương ở vùng nền cổ (ví dụ: vết thương do dao đâm) có thể làm tổn thương đỉnh phổi và màng phổi, gây tràn khí màng phổi.
+Câu 37. Động mạch nào chạy vòng cung ở phía trên và tì vào đỉnh phổi, tạo thành một rãnh trên bề mặt phổi?
+A. Động mạch cảnh chung
+B. Động mạch đốt sống
+C. Động mạch dưới đòn
+D. Động mạch ngực trong
+Đáp án: C
+Giải thích: Động mạch dưới đòn, sau khi xuất phát (bên phải từ thân cánh tay đầu, bên trái từ cung ĐMC), sẽ chạy vòng lên trên và ra ngoài để đi vào nách. Trong quá trình này, nó bắt chéo ngay phía trên đỉnh phổi và vòm màng phổi, để lại một ấn hay rãnh rõ rệt. Mối liên quan này rất quan trọng trong phẫu thuật và chẩn đoán hình ảnh.
+Câu 38. Tình huống lâm sàng: Một bệnh nhân bị u Pancoast (u đỉnh phổi). Khối u này có thể xâm lấn vào cấu trúc thần kinh nào nằm ngay sau đỉnh phổi, gây ra hội chứng Horner (sụp mi, co đồng tử, không tiết mồ hôi nửa mặt)?
+A. Thần kinh hoành
+B. Thần kinh lang thang
+C. Hạch cổ - ngực (hạch sao)
+D. Đám rối thần kinh cánh tay
+Đáp án: C
+Giải thích: Hội chứng Horner là do tổn thương chuỗi hạch giao cảm cổ. Đỉnh phổi có liên quan mật thiết ở phía sau với hạch giao cảm cổ dưới và hạch ngực 1, hai hạch này thường hợp nhất tạo thành hạch cổ-ngực hay hạch sao. Một khối u ở đỉnh phổi (u Pancoast) có thể dễ dàng xâm lấn vào hạch sao, làm gián đoạn đường đi của các sợi giao cảm lên đầu mặt, gây ra các triệu chứng kinh điển của hội chứng Horner.
+Câu 39. Mặt hoành của phổi phải lõm sâu hơn phổi trái. Nguyên nhân chính là gì?
+A. Tim lệch sang trái
+B. Gan đẩy vòm hoành phải lên cao hơn
+C. Phổi phải có 3 thùy nên nặng hơn
+D. Lách đẩy vòm hoành trái xuống thấp
+Đáp án: B
+Giải thích: Đáy phổi (hay mặt hoành) có hình lõm, úp lên vòm hoành. Vòm hoành bên phải bị gan (cơ quan lớn nhất trong ổ bụng) nằm ngay bên dưới đẩy lên cao hơn so với vòm hoành bên trái. Do đó, mặt hoành của phổi phải cũng lõm sâu hơn tương ứng. Điều này cũng làm cho phổi phải ngắn hơn nhưng rộng hơn phổi trái.
+Câu 40. Mặt trung thất của phổi trái có một khuyết sâu và rộng hơn so với phổi phải, gọi là ấn tim. Ấn này chủ yếu do phần nào của tim tạo nên?
+A. Tâm nhĩ phải và tâm thất phải
+B. Tâm thất trái và tiểu nhĩ trái
+C. Tĩnh mạch chủ trên và cung động mạch chủ
+D. Thân động mạch phổi và tâm nhĩ trái
+Đáp án: B
+Giải thích: Vì tim nằm lệch sang bên trái trong lồng ngực, nó tạo ra một ấn sâu trên mặt trung thất của phổi trái, gọi là ấn tim. Phần tim tiếp xúc trực tiếp và tạo ra ấn này chủ yếu là tâm thất trái và tiểu nhĩ trái. Ấn tim ở phổi phải nhỏ hơn và chủ yếu do tâm nhĩ phải tạo nên.
+Câu 41. Trên mặt trung thất của phổi PHẢI, rãnh của cung tĩnh mạch đơn nằm ở vị trí nào so với rốn phổi?
+A. Phía trước rốn phổi
+B. Phía dưới rốn phổi
+C. Phía trên rốn phổi
+D. Phía sau rốn phổi
+Đáp án: C
+Giải thích: Các ấn và rãnh trên mặt trung thất là bản đồ của các cơ quan lân cận. Ở phổi phải, tĩnh mạch đơn chạy lên ở bên phải cột sống, sau đó vòng ra trước, ở phía trên rốn phổi, để đổ vào tĩnh mạch chủ trên. Vòng cung này tạo ra một rãnh sâu và đặc trưng ngay phía trên rốn phổi phải.
+Câu 42. Rãnh lớn và sâu nhất trên mặt trung thất của phổi TRÁI, chạy từ trên rốn phổi xuống sau rốn phổi, là do cấu trúc nào tạo nên?
+A. Thực quản
+B. Tĩnh mạch chủ trên
+C. Cung động mạch chủ và động mạch chủ xuống
+D. Tĩnh mạch đơn và bán đơn
+Đáp án: C
+Giải thích: Cung động mạch chủ và động mạch chủ xuống là những cấu trúc lớn nhất ở trung thất sau bên trái. Chúng tì vào mặt trung thất của phổi trái, tạo ra một rãnh liên tục, rộng và sâu. Rãnh này bắt đầu bằng cung động mạch chủ ở phía trên rốn phổi, sau đó chạy thẳng xuống phía sau rốn phổi và dây chằng phổi, tương ứng với đường đi của động mạch chủ xuống.
+Câu 43. Bờ trước của phổi trái có một khuyết lớn ở phần dưới, được gọi là khuyết tim. Phần thấp nhất của bờ trước, có hình lưỡi nhỏ nhô ra, được gọi là gì?
+A. Mỏm tim
+B. Lưỡi phổi
+C. Đáy phổi
+D. Thùy giữa
+Đáp án: B
+Giải thích: Do tim lệch sang trái, bờ trước của phổi trái không đi thẳng xuống như bên phải mà có một khuyết sâu gọi là khuyết tim. Ngay bên dưới khuyết tim, phần trước dưới của thùy trên trái tạo thành một mỏm nhỏ hình lưỡi, được gọi là lưỡi. Lưỡi của phổi trái được xem là cấu trúc tương đồng với thùy giữa của phổi phải.
+Câu 44. Phổi phải được chia thành 3 thùy (trên, giữa, dưới) bởi hai khe là:
+A. Khe ngang và khe bên
+B. Khe chếch và khe dọc
+C. Khe chếch và khe ngang
+D. Khe trên và khe dưới
+Đáp án: C
+Giải thích: Phổi phải có hai khe gian thùy. Khe chếch là khe lớn, chạy từ sau trên xuống trước dưới, ngăn cách thùy dưới với thùy trên và thùy giữa. Khe ngang chỉ có ở phổi phải, chạy từ khe chếch ra phía trước, ngăn cách thùy trên và thùy giữa. Phổi trái chỉ có một khe chếch.
+Câu 45. Trên phim X-quang ngực chụp thẳng (trước-sau), khe nào sau đây thường có thể được nhìn thấy như một đường mờ nằm ngang?
+A. Khe chếch phải
+B. Khe chếch trái
+C. Khe ngang của phổi phải
+D. Khe tĩnh mạch đơn
+Đáp án: C
+Giải thích: Khe ngang của phổi phải chạy gần như trong một mặt phẳng nằm ngang, từ đường nách giữa ra bờ trước phổi ở ngang mức khoang gian sườn 4. Do hướng đi này, nó thường có thể được nhìn thấy trên phim X-quang ngực thẳng như một đường mờ, mảnh. Ngược lại, các khe chếch chạy xiên từ trên xuống dưới và từ sau ra trước nên thường không thấy rõ trên phim thẳng mà chỉ thấy rõ trên phim nghiêng.
+Câu 46. Tình huống lâm sàng: Một bệnh nhân được chụp CT ngực có độ phân giải cao. Bác sĩ mô tả một dải mỏng, cong đi từ mặt bên vào đến rốn phổi, ngăn cách thùy dưới với các thùy trên và giữa. Đây là hình ảnh của cấu trúc nào?
+A. Dây chằng phổi
+B. Khe chếch
+C. Vách liên tiểu thùy
+D. Khe ngang
+Đáp án: B
+Giải thích: Khe chếch là một mặt phẳng cong, chia tách các thùy phổi. Trên các hình ảnh cắt lớp như CT scan, đặc biệt là CT độ phân giải cao (HRCT), khe chếch hiện ra như một dải hoặc một đường cong avascular (không có mạch máu) rõ nét, đi từ ngoại vi vào trung tâm. Việc xác định chính xác các khe này giúp định vị tổn thương trong các thùy phổi tương ứng.
+Câu 47. "Thùy tĩnh mạch đơn" là một biến thể giải phẫu của phổi phải, được tạo ra khi:
+A. Tĩnh mạch đơn đi lạc vào trong nhu mô phổi.
+B. Tĩnh mạch đơn bị bao bọc bởi một nếp gấp của màng phổi, tạo ra một khe phụ.
+C. Một nhánh phế quản phụ đi vào tĩnh mạch đơn.
+D. Thùy trên và thùy giữa dính lại với nhau quanh tĩnh mạch đơn.
+Đáp án: B
+Giải thích: Thùy tĩnh mạch đơn không phải là một thùy thật sự về mặt giải phẫu phế quản-phổi. Nó là một biến thể bẩm sinh xảy ra khi cung tĩnh mạch đơn, thay vì vòng qua trên rốn phổi, lại đi xuyên qua đỉnh của thùy trên phải, kéo theo hai lá màng phổi thành và tạng tạo thành một "mạc treo" chứa tĩnh mạch. Khe giả được tạo ra này chia phần trong của thùy trên thành một "thùy" phụ. Trên X-quang, nó có hình ảnh giọt nước ngược đặc trưng.
+Câu 48. Khi một người giơ thẳng tay lên trên đầu, đường đi của khe chếch trên thành ngực gần như trùng với bờ nào của xương vai?
+A. Bờ ngoài
+B. Bờ trên
+C. Bờ trong
+D. Gai vai
+Đáp án: C
+Giải thích: Khe chếch có một đường chiếu tương đối lên thành ngực. Một cách đơn giản để xác định vị trí của nó là yêu cầu bệnh nhân giơ thẳng tay qua đầu. Khi đó, đường đi của khe chếch (đặc biệt là bên trái) gần như chạy song song và dọc theo bờ trong (bờ cột sống) của xương vai. Đây là một mẹo lâm sàng hữu ích để ước lượng vị trí các thùy phổi khi nghe phổi.
+Câu 49. So với phổi trái, phổi phải thường có đặc điểm nào sau đây?
+A. Dài hơn, hẹp hơn và nhẹ hơn
+B. Ngắn hơn, rộng hơn và nặng hơn
+C. Dài hơn, rộng hơn và nặng hơn
+D. Ngắn hơn, hẹp hơn và nhẹ hơn
+Đáp án: B
+Giải thích: Mặc dù có vẻ nghịch lý, phổi phải tuy ngắn hơn phổi trái (do vòm hoành phải cao hơn), nhưng nó lại rộng hơn (do tim chiếm không gian bên trái) và có dung tích cũng như trọng lượng lớn hơn. Phổi phải có 3 thùy, trong khi phổi trái chỉ có 2 thùy. Trọng lượng trung bình của phổi phải là khoảng 625g, so với 565g của phổi trái.
+Câu 50. Bờ dưới của phổi, khi thở bình thường, đối chiếu lên thành ngực ở đường nách giữa là ngang mức xương sườn nào?
+A. Xương sườn 6
+B. Xương sườn 8
+C. Xương sườn 10
+D. Xương sườn 12
+Đáp án: B
+Giải thích: Việc đối chiếu các bờ phổi lên thành ngực là cực kỳ quan trọng trong khám lâm sàng (gõ, nghe) và các thủ thuật. Bờ dưới của phổi đi theo một đường cong. Ở đường giữa đòn, nó cắt xương sườn 6. Ở đường nách giữa, nó cắt xương sườn 8. Và ở phía sau, nó nằm ngang mức mỏm gai đốt sống ngực 10. Cần lưu ý rằng bờ dưới của màng phổi đi xuống thấp hơn bờ dưới của phổi.
+Câu 51. Phần sau của mặt sườn phổi, tiếp xúc với thân các đốt sống ngực, được gọi là gì?
+A. Phần trung thất
+B. Phần cột sống
+C. Phần hoành
+D. Phần đỉnh
+Đáp án: B
+Giải thích: Mặt sườn của phổi là mặt lồi, rộng, áp vào mặt trong của lồng ngực. Phần sau của mặt sườn này, nơi nó tiếp xúc với các thân đốt sống ngực, đĩa gian đốt sống và các mạch máu gian sườn sau, được gọi là phần cột sống. Một số tài liệu gộp phần này với mặt trung thất để tạo thành "mặt trong" của phổi.
+Câu 52. Dây chằng phổi là gì?
+A. Một dải mô xơ nối phổi với cơ hoành.
+B. Một nếp gấp của màng phổi thành nối rốn phổi với cột sống.
+C. Nơi màng phổi tạng và màng phổi trung thất liên tiếp với nhau bên dưới rốn phổi.
+D. Phần dày lên của màng phổi tạng tại rốn phổi.
+Đáp án: C
+Giải thích: Tại rốn phổi, màng phổi thành (phần trung thất) quặt ra để liên tiếp với màng phổi tạng bao bọc lấy phổi. Nếp quặt này không chỉ giới hạn ở chu vi rốn phổi mà còn kéo dài xuống dưới như một nếp gấp hai lá, gọi là dây chằng phổi. Dây chằng phổi giúp cố định thùy dưới của phổi và cho phép sự di chuyển của các cấu trúc rốn phổi trong khi hô hấp.
+Câu 53. Tình huống lâm sàng: Một bệnh nhân bị dao đâm ở khoang gian sườn 5 trên đường nách giữa bên trái. Cấu trúc nào của phổi có khả năng bị tổn thương cao nhất?
+A. Thùy trên
+B. Thùy dưới
+C. Cả thùy trên và thùy dưới tại vị trí khe chếch
+D. Lưỡi phổi
+Đáp án: C
+Giải thích: Đường đi của khe chếch trái trên thành ngực đi qua khoang gian sườn 5 trên đường nách giữa. Do đó, một vết thương xuyên thấu tại vị trí này có khả năng cao sẽ làm tổn thương cả hai thùy mà khe chếch ngăn cách, tức là cả phần dưới của thùy trên và phần trên của thùy dưới. Việc nắm vững vị trí đối chiếu của các khe là rất quan trọng để dự đoán tổn thương.
+Câu 54. Ấn của thực quản trên phổi phải nằm ở đâu?
+A. Phía trước rốn phổi
+B. Phía trên rốn phổi, sau rãnh tĩnh mạch chủ trên
+C. Phía sau rốn phổi và dây chằng phổi
+D. Trên mặt hoành
+Đáp án: C
+Giải thích: Thực quản chạy trong trung thất sau, hơi lệch sang phải ở đoạn trên rồi sang trái ở đoạn dưới. Ở đoạn ngực giữa, bờ phải của thực quản tì vào mặt trung thất của phổi phải, tạo ra một rãnh dọc nằm ngay phía sau rốn phổi và dây chằng phổi.
+Câu 55. Tại sao việc xác định tính toàn vẹn của các khe gian thùy lại quan trọng trước khi phẫu thuật cắt thùy phổi?
+A. Để xác định nguồn cấp máu cho thùy.
+B. Vì những người có khe không đầy đủ dễ bị tràn khí sau mổ hơn.
+C. Để đánh giá chức năng hô hấp của thùy.
+D. Vì nó quyết định đường rạch da.
+Đáp án: B
+Giải thích: Các khe gian thùy có thể không hoàn toàn chia tách các thùy (khe không đầy đủ). Trong trường hợp này, nhu mô phổi giữa các thùy vẫn còn thông thương với nhau. Khi phẫu thuật cắt một thùy, nếu khe không đầy đủ, không khí từ thùy còn lại có thể bị rò rỉ qua diện cắt không được bao bọc bởi màng phổi, dẫn đến tình trạng tràn khí kéo dài sau mổ. Việc đánh giá trước khe gian thùy giúp phẫu thuật viên tiên lượng và có biện pháp xử lý phù hợp.
+ 
+Phần IV: Phân thùy Phế quản-Phổi và Cấu trúc Rốn phổi 
+Câu 56. Phân thùy phế quản-phổi nào sau đây thuộc thùy trên của phổi phải?
+A. Phân thùy bên (IV)
+B. Phân thùy lưỡi trên (IV)
+C. Phân thùy sau (II)
+D. Phân thùy trên (VI)
+Đáp án: C
+Giải thích: Thùy trên của phổi phải có 3 phân thùy: I - Đỉnh, II - Sau, và III - Trước. Phân thùy bên (IV) thuộc thùy giữa phải. Phân thùy lưỡi trên (IV) thuộc thùy trên trái. Phân thùy trên (VI) thuộc thùy dưới (cả hai bên).
+Câu 57. Phân thùy phế quản-phổi nào sau đây thuộc thùy dưới của phổi trái?
+A. Phân thùy giữa (V)
+B. Phân thùy lưỡi dưới (V)
+C. Phân thùy đáy bên (IX)
+D. Phân thùy trước (III)
+Đáp án: C
+Giải thích: Thùy dưới của phổi trái có các phân thùy: VI - Trên (đỉnh), VII - Đáy giữa, VIII - Đáy trước, IX - Đáy bên, và X - Đáy sau. Phân thùy giữa (V) thuộc thùy giữa phải. Phân thùy lưỡi dưới (V) thuộc thùy trên trái. Phân thùy trước (III) thuộc thùy trên (cả hai bên).
+Câu 58. Trong một phân thùy phế quản-phổi, các nhánh của động mạch phổi và phế quản phân thùy có vị trí như thế nào so với các nhánh của tĩnh mạch phổi?
+A. Cả ba cấu trúc đi cùng nhau ở trung tâm phân thùy.
+B. Động mạch và phế quản ở trung tâm, tĩnh mạch ở ngoại vi (trong vách gian phân thùy).
+C. Tĩnh mạch và phế quản ở trung tâm, động mạch ở ngoại vi.
+D. Động mạch và tĩnh mạch ở trung tâm, phế quản ở ngoại vi.
+Đáp án: B
+Giải thích: Sự sắp xếp này là nền tảng cho phẫu thuật cắt phân thùy. Mỗi phân thùy phế quản-phổi có một cuống trung tâm bao gồm nhánh phế quản phân thùy và nhánh động mạch phổi đi vào. Máu sau khi trao đổi khí được dẫn lưu bởi các nhánh của tĩnh mạch phổi, các tĩnh mạch này chạy ở ngoại vi của phân thùy, trong các vách mô liên kết ngăn cách nó với các phân thùy lân cận (vách gian phân thùy). Do đó, các tĩnh mạch này dẫn lưu máu từ hai phân thùy kế cận.
+Câu 59. Tại rốn phổi PHẢI, mối tương quan từ trên xuống dưới của các cấu trúc chính là gì?
+A. Động mạch phổi, Phế quản, Tĩnh mạch phổi
+B. Phế quản thùy trên, Động mạch phổi, Tĩnh mạch phổi dưới
+C. Tĩnh mạch phổi, Động mạch phổi, Phế quản
+D. Động mạch phổi, Tĩnh mạch phổi, Phế quản
+Đáp án: B
+Giải thích: Rốn phổi phải có sự sắp xếp đặc trưng. Ở vị trí cao nhất là phế quản thùy trên (còn gọi là phế quản trên động mạch). Ngay dưới nó là động mạch phổi. Ở vị trí thấp hơn là phế quản cho thùy giữa và dưới (phế quản dưới động mạch). Các tĩnh mạch phổi thường nằm ở phía trước và dưới cùng (tĩnh mạch phổi dưới là thấp nhất). Một cách tổng quát từ trước ra sau là: Tĩnh mạch phổi trên, Động mạch phổi, Phế quản.
+Câu 60. Tại rốn phổi TRÁI, cấu trúc nào thường nằm ở vị trí cao nhất?
+A. Phế quản chính
+B. Động mạch phổi
+C. Tĩnh mạch phổi trên
+D. Tĩnh mạch phổi dưới
+Đáp án: B
+Giải thích: Khác với bên phải, tại rốn phổi trái, động mạch phổi trái bắt chéo lên phía trên phế quản chính trái. Do đó, động mạch phổi là cấu trúc nằm cao nhất. Phế quản chính nằm sau và dưới động mạch. Các tĩnh mạch phổi nằm ở phía trước và dưới. (Động mạch phổi nằm Trước phế quản bên Phải, và trên bên Trái).
+Câu 61. Tình huống lâm sàng: Một bệnh nhân được chỉ định phẫu thuật cắt phân thùy đỉnh (I) của thùy trên phổi phải. Trong quá trình phẫu thuật, phẫu thuật viên sẽ tìm và thắt các nhánh mạch máu và phế quản đi vào trung tâm phân thùy. Sau đó, mặt phẳng bóc tách sẽ được phát triển dọc theo cấu trúc nào?
+A. Động mạch gian phân thùy
+B. Tĩnh mạch gian phân thùy
+C. Phế quản gian phân thùy
+D. Màng phổi tạng
+Đáp án: B
+Giải thích: Như đã giải thích ở câu 58, các tĩnh mạch phổi chạy trong các vách gian phân thùy. Các vách này là mặt phẳng vô mạch tương đối, lý tưởng cho việc bóc tách phẫu thuật. Bằng cách đi theo các tĩnh mạch gian phân thùy, phẫu thuật viên có thể tách rời phân thùy bệnh lý ra khỏi các phân thùy lành lân cận một cách an toàn, ít chảy máu và bảo tồn tối đa nhu mô phổi lành.
+Câu 62. Cuống phổi bao gồm tất cả các cấu trúc sau, NGOẠI TRỪ:
+A. Phế quản chính
+B. Động mạch và tĩnh mạch phổi
+C. Thần kinh hoành
+D. Động mạch và tĩnh mạch phế quản
+Đáp án: C
+Giải thích: Cuống phổi là tập hợp các cấu trúc đi vào và đi ra khỏi phổi tại rốn phổi, được bao bọc trong màng phổi. Nó bao gồm: phế quản chính, động mạch phổi, hai tĩnh mạch phổi, các mạch phế quản, đám rối thần kinh phổi, mạch bạch huyết và hạch bạch huyết. Thần kinh hoành, mặc dù chạy gần đó, nhưng nó nằm ở phía trước cuống phổi và đi xuống cơ hoành, chứ không phải là một thành phần của cuống phổi.
+Câu 63. Tình huống lâm sàng: Một bệnh nhân bị ung thư phổi ở phân thùy đáy trước (VIII) của thùy dưới trái. Các hạch bạch huyết đầu tiên mà tế bào ung thư có khả năng di căn đến là nhóm hạch nào?
+A. Hạch cạnh khí quản
+B. Hạch khí-phế quản dưới (hạch cựa)
+C. Hạch rốn phổi (phế quản-phổi)
+D. Hạch cổ sâu
+Đáp án: C
+Giải thích: Dẫn lưu bạch huyết của phổi đi theo một trật tự từ ngoại vi vào trung tâm. Bạch huyết từ các phân thùy sẽ đổ về các hạch nằm ngay tại rốn phổi, gọi là các hạch phế quản-phổi hay hạch rốn phổi. Từ đây, bạch huyết mới tiếp tục đi lên các hạch khí-phế quản ở quanh ngã ba khí-phế quản, và sau đó lên các hạch cạnh khí quản. Do đó, hạch rốn phổi là chặng di căn đầu tiên (N1).
+Câu 64. Tiểu thùy phổi bậc hai là đơn vị phổi nhỏ nhất được bao quanh bởi các vách mô liên kết. Nó chứa khoảng bao nhiêu tiểu phế quản tận?
+A. 1-2
+B. 3-5
+C. 6
+D. 10-12
+Đáp án: C
+Giải thích: Tiểu thùy phổi bậc hai là một khái niệm quan trọng trong chẩn đoán hình ảnh CT ngực. Nó là một đơn vị đa diện, có đường kính khoảng 1-2.5 cm, được bao bọc bởi các vách liên tiểu thùy. Mỗi tiểu thùy bậc hai chứa khoảng 3-12 tiểu phế quản tận và các nang tương ứng. Có khoảng 6 tiểu phế quản tận.
+Câu 65. Cấu trúc nào sau đây KHÔNG có mạch bạch huyết?
+A. Niêm mạc phế quản
+B. Mô liên kết quanh phế quản
+C. Màng phổi tạng
+D. Thành của các phế nang
+Đáp án: D
+Giải thích: Hệ thống bạch huyết của phổi rất phong phú, có vai trò quan trọng trong việc thanh thải dịch và các hạt bụi, cũng như trong đáp ứng miễn dịch. Tuy nhiên, các mạch bạch huyết chỉ đi đến các tiểu phế quản hô hấp. Thành của các ống phế nang và các phế nang, nơi diễn ra sự trao đổi khí, không có mạch bạch huyết. Dịch từ khoảng kẽ phế nang phải di chuyển đến các tiểu phế quản lân cận để được hấp thu vào hệ bạch huyết.
+Câu 66. Tĩnh mạch phổi trên phải thường được tạo thành bởi sự hợp lại của các tĩnh mạch từ những thùy nào?
+A. Thùy trên và thùy dưới
+B. Chỉ từ thùy trên
+C. Thùy trên và thùy giữa
+D. Thùy giữa và thùy dưới
+Đáp án: C
+Giải thích: Thông thường, ở phổi phải có ba thùy nhưng chỉ có hai tĩnh mạch phổi chính. Tĩnh mạch phổi trên phải được tạo thành do sự hợp nhất của các tĩnh mạch dẫn lưu cho thùy trên và thùy giữa. Tĩnh mạch phổi dưới phải dẫn lưu cho toàn bộ thùy dưới. Tuy nhiên, có những biến thể giải phẫu trong đó tĩnh mạch thùy giữa đổ vào tĩnh mạch phổi dưới hoặc đổ riêng vào tâm nhĩ trái.
+Câu 67. Tĩnh mạch phổi dưới trái được tạo thành bởi sự hợp lại của những tĩnh mạch nào?
+A. Tĩnh mạch phân thùy trước và tĩnh mạch lưỡi
+B. Tĩnh mạch phân thùy đỉnh-sau và tĩnh mạch đáy chung
+C. Tĩnh mạch phân thùy trên (đỉnh) và tĩnh mạch đáy chung
+D. Tĩnh mạch lưỡi và tĩnh mạch đáy chung
+Đáp án: C
+Giải thích: Tương tự như bên phải, tĩnh mạch phổi dưới trái dẫn lưu cho toàn bộ thùy dưới trái. Nó được hình thành ở gần rốn phổi do sự hợp lại của hai nhánh chính: một nhánh từ trên xuống là tĩnh mạch của phân thùy trên (phân thùy VI), và một thân chung lớn từ dưới lên gọi là tĩnh mạch đáy chung, vốn thu nhận máu từ tất cả các phân thùy đáy còn lại (VII, VIII, IX, X).
+Câu 68. Các tiểu phế quản được định nghĩa là các phế quản có đường kính dưới 1 mm và có đặc điểm cấu trúc quan trọng nào?
+A. Có nhiều tuyến tiết nhầy
+B. Không còn các tấm sụn trong thành
+C. Được lót bởi biểu mô vảy
+D. Có các phế nang trên thành
+Đáp án: B
+Giải thích: Sự chuyển tiếp từ phế quản sang tiểu phế quản được đánh dấu bằng sự biến mất của các tấm sụn trong thành ống. Các phế quản lớn hơn được giữ cho không bị xẹp nhờ các vòng sụn hoặc tấm sụn. Khi đường kính giảm xuống dưới 1 mm, các tấm sụn này biến mất hoàn toàn, và sự thông thoáng của tiểu phế quản phụ thuộc chủ yếu vào trương lực của cơ trơn và áp lực trong lồng ngực.
+Câu 69. Nang phổi là đơn vị chức năng bao gồm các cấu trúc nằm sau:
+A. Phế quản phân thùy
+B. Tiểu phế quản
+C. Tiểu phế quản tận
+D. Tiểu phế quản hô hấp
+Đáp án: C
+Giải thích: Nang phổi là toàn bộ cấu trúc đường thở và phế nang nằm ở phía sau một tiểu phế quản tận. Nó bao gồm các tiểu phế quản hô hấp (có phế nang trên thành), các ống phế nang, túi phế nang và các phế nang. Đây là đơn vị cơ bản nơi diễn ra sự trao đổi khí.
+Câu 70. Tình huống lâm sàng: Một bệnh nhân bị thuyên tắc động mạch phổi lớn, gây tắc nghẽn nhánh động mạch chính đến thùy dưới phải. Tuy nhiên, nhu mô phổi của thùy này không bị hoại tử hoàn toàn. Cơ chế bảo vệ nào giúp giải thích hiện tượng này?
+A. Sự tăng sinh của các mao mạch mới
+B. Sự cấp máu bù trừ từ tuần hoàn phế quản
+C. Sự chuyển hướng dòng máu từ các thùy khác
+D. Khả năng sống kỵ khí của tế bào phổi
+Đáp án: B
+Giải thích: Phổi có hệ thống cấp máu kép. Khi một nhánh của động mạch phổi bị tắc, nhu mô phổi vẫn có thể nhận được một lượng máu nuôi dưỡng (mặc dù không đủ cho chức năng trao đổi khí) từ các động mạch phế quản (thuộc tuần hoàn hệ thống). Sự thông nối giữa hai hệ thống này ở cấp độ tiểu phế quản và màng phổi giúp cho mô phổi có khả năng chống chịu với tình trạng thiếu máu cục bộ tốt hơn nhiều cơ quan khác, và nhồi máu phổi thực sự không phải lúc nào cũng xảy ra sau thuyên tắc mạch.
+ 
+Phần V: Mạch máu, Thần kinh và Màng phổi 
+Câu 71. Máu từ các tĩnh mạch phế quản sâu chủ yếu đổ về đâu, góp phần tạo ra shunt sinh lý?
+A. Tĩnh mạch đơn
+B. Tĩnh mạch chủ trên
+C. Một tĩnh mạch phổi chính hoặc tâm nhĩ trái
+D. Tĩnh mạch bán đơn phụ
+Đáp án: C
+Giải thích: Hệ thống tĩnh mạch phế quản sâu dẫn lưu máu từ các phế quản nhỏ trong nhu mô phổi. Thay vì đổ về tuần hoàn hệ thống, chúng lại đổ vào các nhánh của tĩnh mạch phổi hoặc trực tiếp vào tâm nhĩ trái. Điều này có nghĩa là một lượng nhỏ máu nghèo oxy từ tuần hoàn phế quản được trộn lẫn với máu giàu oxy trong tĩnh mạch phổi trước khi về tim trái. Đây chính là một trong những cơ chế tạo ra "shunt sinh lý", giải thích tại sao độ bão hòa oxy trong máu động mạch hệ thống không bao giờ đạt 100% tuyệt đối.
+Câu 72. Kích thích thần kinh giao cảm lên phổi gây ra tác dụng chủ yếu nào sau đây?
+A. Co phế quản
+B. Tăng tiết niêm dịch
+C. Co mạch máu khí phế quản
+D. Giãn mạch phổi
+Đáp án: C
+Giải thích: Vai trò của hệ giao cảm trên cơ trơn phế quản ở người là tương đối yếu. Tác dụng chính và rõ rệt nhất của kích thích giao cảm lên hệ hô hấp là gây co các mạch máu thuộc tuần hoàn phế quản. Nó cũng có thể gây giãn phế quản nhẹ (thông qua thụ thể beta-2), nhưng tác dụng này yếu hơn nhiều so với tác dụng gây co phế quản của hệ đối giao cảm.
+Câu 73. Tình huống lâm sàng: Một bệnh nhân bị giãn phế quản mạn tính có đợt ho ra máu sét đánh. Nguồn chảy máu có khả năng cao nhất đến từ đâu?
+A. Các mao mạch phế nang bị vỡ
+B. Một nhánh của động mạch phổi bị ăn mòn
+C. Các động mạch phế quản bị phì đại và ăn mòn
+D. Vỡ tĩnh mạch phổi
+Đáp án: C
+Giải thích: Ho ra máu lượng lớn, đe dọa tính mạng thường không xuất phát từ tuần hoàn phổi áp lực thấp. Trong các bệnh lý viêm mạn tính như giãn phế quản, lao phổi, các động mạch phế quản (thuộc tuần hoàn hệ thống, áp lực cao) sẽ bị phì đại, tăng sinh và trở nên ngoằn ngoèo, mỏng manh. Sự ăn mòn và vỡ của các động mạch phế quản phì đại này vào lòng đường thở là nguyên nhân phổ biến nhất gây ho ra máu sét đánh.
+Câu 74. Màng phổi thành bao gồm tất cả các phần sau, NGOẠI TRỪ:
+A. Màng phổi sườn
+B. Màng phổi hoành
+C. Màng phổi trung thất
+D. Màng phổi gian thùy
+Đáp án: D
+Giải thích: Màng phổi là một túi thanh mạc hai lá. Lá ngoài, lót mặt trong thành ngực, cơ hoành và trung thất, được gọi là màng phổi thành. Nó được chia thành 3 phần tương ứng: màng phổi sườn, màng phổi hoành và màng phổi trung thất. Lá trong, dính sát vào bề mặt phổi và lách vào các khe gian thùy, được gọi là màng phổi tạng (hay màng phổi phổi). Do đó, màng phổi gian thùy là một phần của màng phổi tạng, không phải màng phổi thành.
+Câu 75. Khoang ảo nằm giữa lá thành và lá tạng của màng phổi được gọi là gì?
+A. Khoang trung thất
+B. Ổ màng phổi
+C. Ngách sườn hoành
+D. Khoang ngoài màng phổi
+Đáp án: B
+Giải thích: Ổ màng phổi là một khoang tiềm tàng (khoang ảo) nằm giữa màng phổi thành và màng phổi tạng. Trong điều kiện sinh lý, khoang này chỉ chứa một lớp dịch mỏng để hai lá màng phổi trượt lên nhau dễ dàng. Nó có áp lực âm so với áp suất khí quyển, giúp cho phổi luôn nở ra. Khi có khí (tràn khí) hoặc dịch (tràn dịch) lọt vào khoang này, nó sẽ trở thành một khoang thực sự.
+Câu 76. Ngách sườn hoành là nơi thấp nhất của ổ màng phổi, được tạo bởi sự gặp nhau của hai phần màng phổi thành nào?
+A. Màng phổi sườn và màng phổi trung thất
+B. Màng phổi trung thất và màng phổi hoành
+C. Màng phổi sườn và màng phổi hoành
+D. Màng phổi cổ và màng phổi sườn
+Đáp án: C
+Giải thích: Các ngách màng phổi là những "góc" của ổ màng phổi, nơi các phần khác nhau của màng phổi thành lật lên nhau. Ngách sườn hoành là ngách lớn và quan trọng nhất về mặt lâm sàng, nằm ở góc tạo bởi màng phổi sườn (lót mặt trong các xương sườn) và màng phổi hoành (che phủ cơ hoành). Vì là nơi thấp nhất, dịch trong ổ màng phổi (tràn dịch) sẽ đọng lại ở đây đầu tiên.
+Câu 77. Màng phổi tạng nhận cảm giác từ đâu và có đặc điểm cảm giác như thế nào?
+A. Từ thần kinh gian sườn, nhạy cảm với đau và nhiệt độ.
+B. Từ thần kinh hoành, nhạy cảm với sự căng giãn.
+C. Từ các sợi cảm tạng tự chủ, không nhạy cảm với đau.
+D. Từ các nhánh của thần kinh lang thang, gây ra cảm giác ho.
+Đáp án: C
+Giải thích: Có sự khác biệt cơ bản về sự chi phối thần kinh cảm giác giữa hai lá màng phổi. Màng phổi tạng được chi phối bởi các sợi thần kinh tự chủ (cảm giác tạng) đi cùng với các mạch máu và phế quản. Nó không có các thụ thể cảm nhận đau, nhiệt hay tiếp xúc. Do đó, bản thân nhu mô phổi và màng phổi tạng là "vô cảm" với các kích thích gây đau thông thường.
+Câu 78. Cảm giác đau từ màng phổi sườn và phần ngoại vi của màng phổi hoành được dẫn truyền bởi thần kinh nào?
+A. Thần kinh hoành
+B. Thần kinh gian sườn
+C. Thần kinh lang thang
+D. Thần kinh giao cảm
+Đáp án: B
+Giải thích: Màng phổi sườn và phần ngoại vi của màng phổi hoành được chi phối cảm giác bởi các thần kinh gian sườn tương ứng. Đây là cảm giác thân thể, rất nhạy cảm với đau và có thể định vị chính xác. Do đó, khi các vùng màng phổi này bị viêm (viêm màng phổi), bệnh nhân sẽ cảm thấy đau nhói, khu trú tại một vùng trên thành ngực, và đau tăng lên khi ho hoặc hít thở sâu.
+Câu 79. Tình huống lâm sàng: Một bệnh nhân bị áp-xe dưới cơ hoành gây kích thích phần trung tâm của màng phổi hoành. Bệnh nhân sẽ cảm thấy đau ở đâu?
+A. Vùng thượng vị
+B. Vùng hạ sườn cùng bên
+C. Vùng thắt lưng cùng bên
+D. Vùng cổ dưới và đỉnh vai cùng bên
+Đáp án: D
+Giải thích: Đây là một ví dụ kinh điển về đau quy chiếu. Phần trung tâm của màng phổi hoành được chi phối cảm giác bởi thần kinh hoành. Thần kinh hoành xuất phát từ các rễ cổ C3, C4, C5. Các rễ thần kinh này cũng chi phối cảm giác da cho vùng vai (qua thần kinh trên đòn). Do đó, khi phần trung tâm màng phổi hoành bị kích thích, não bộ sẽ "nhầm lẫn" và diễn giải tín hiệu đau này là đến từ vùng vai. Đây được gọi là dấu hiệu Kehr.
+Câu 80. Tràn dịch màng phổi là sự tích tụ dịch trong ổ màng phổi. Trên phim X-quang ngực thẳng, hình ảnh kinh điển của tràn dịch màng phổi mức độ vừa là gì?
+A. Hình ảnh phổi tăng sáng, không có vân mạch
+B. Hình ảnh đông đặc phổi hình tam giác
+C. Hình ảnh đường cong mờ, lõm lên trên (đường cong Damoiseau hay mặt khum bên)
+D. Hình ảnh các đường Kerley B
+Đáp án: C
+Giải thích: Khi dịch tích tụ trong khoang màng phổi, do sức căng bề mặt và sự đàn hồi của phổi, mức dịch không nằm ngang mà có xu hướng cao hơn ở phía bên và thấp hơn ở giữa, tạo thành một đường cong có mặt lõm hướng lên trên. Hình ảnh này được gọi là đường cong Damoiseau hoặc dấu hiệu mặt khum bên, là một dấu hiệu X-quang rất đặc trưng của tràn dịch màng phổi tự do.
+Câu 81. Tràn khí màng phổi là tình trạng gì?
+A. Tích tụ khí trong phế nang
+B. Tích tụ khí trong trung thất
+C. Tích tụ khí trong ổ màng phổi
+D. Tích tụ khí trong mô kẽ của phổi
+Đáp án: C
+Giải thích: Tràn khí màng phổi xảy ra khi có sự thông thương giữa ổ màng phổi (vốn có áp lực âm) với khí quyển (qua vết thương thành ngực) hoặc với phế nang (do vỡ bóng khí). Không khí sẽ tràn vào làm mất áp lực âm, khiến phổi bị xẹp lại. Trên X-quang, sẽ thấy khoang màng phổi tăng sáng, không có vân mạch, và thấy được đường viền của màng phổi tạng bị đẩy vào trong.
+Câu 82. Màng trên màng phổi hay mạc Sibson là một màng mô liên kết che phủ cấu trúc nào?
+A. Rốn phổi
+B. Đáy phổi
+C. Vòm màng phổi (màng phổi cổ)
+D. Dây chằng phổi
+Đáp án: C
+Giải thích: Vòm màng phổi (màng phổi cổ) là phần màng phổi thành nhô lên trên lỗ trên lồng ngực, che phủ đỉnh phổi. Để tăng cường sự vững chắc cho cấu trúc này và chống lại sự thay đổi áp lực trong lồng ngực, nó được che phủ ở phía trên bởi một tấm mạc sợi-cơ gọi là màng trên màng phổi. Màng này căng từ mỏm ngang đốt sống C7 đến bờ trong xương sườn 1.
+Câu 83. Vị trí thấp nhất của đường lật sườn-hoành của màng phổi ở bên phải, đối chiếu trên đường nách giữa, là ngang mức xương sườn nào?
+A. Xương sườn 8
+B. Xương sườn 9
+C. Xương sườn 10
+D. Xương sườn 11
+Đáp án: C
+Giải thích: Cần phân biệt rõ bờ dưới của phổi và bờ dưới của màng phổi. Bờ dưới của màng phổi (đường lật sườn-hoành) nằm thấp hơn bờ dưới của phổi khoảng 2 khoang gian sườn. Do đó, nếu bờ dưới phổi ở đường nách giữa là xương sườn 8, thì bờ dưới của màng phổi ở cùng đường này sẽ là xương sườn 10. Khoảng không gian giữa hai bờ này chính là ngách sườn hoành.
+Câu 84. Ngách sườn-trung thất ở bên trái rõ rệt nhất ở vùng nào?
+A. Vùng đỉnh phổi
+B. Phía sau xương ức, ngang mức góc ức
+C. Vùng tương ứng với khuyết tim
+D. Phía sau dây chằng phổi
+Đáp án: C
+Giải thích: Ngách sườn-trung thất là khoang ảo nằm ở phía trước, nơi màng phổi sườn gặp màng phổi trung thất. Ở bên phải, bờ trước của phổi và đường lật màng phổi gần như trùng nhau. Tuy nhiên, ở bên trái, do có khuyết tim, bờ trước của phổi lùi ra ngoài, trong khi đường lật màng phổi vẫn ở gần đường giữa. Điều này tạo ra một ngách sườn-trung thất rộng ở phía trước tim, nơi chỉ có màng phổi che phủ ngoại tâm mạc.
+Câu 85. Tình huống lâm sàng: Khi tiến hành phẫu thuật thận từ phía sau (đường mổ lưng), phẫu thuật viên phải rất cẩn thận ở cực trên của thận. Nếu đường rạch quá cao, có nguy cơ làm tổn thương cấu trúc nào?
+A. Gan
+B. Lách
+C. Màng phổi và cơ hoành ở ngách sườn hoành
+D. Động mạch chủ bụng
+Đáp án: C
+Giải thích: Cực trên của thận nằm tương đối cao, liên quan với mặt dưới của cơ hoành. Ở phía sau, ngách sườn hoành của màng phổi có thể đi xuống thấp, đôi khi bắt chéo qua xương sườn 12. Do đó, một đường rạch không cẩn thận ở vùng này có thể đi xuyên qua cơ hoành và làm rách màng phổi, gây tràn khí màng phổi trong quá trình phẫu thuật thận.
+ 
+Phần VI: Các Tình huống Lâm sàng 
+Câu 86. Tình huống lâm sàng: Một người đàn ông 55 tuổi, nghiện thuốc lá nặng, đến khám vì đau vai phải lan xuống mặt trong cánh tay, yếu các cơ bàn tay và sụp mi mắt phải. X-quang ngực cho thấy một khối mờ ở đỉnh phổi phải. Chẩn đoán phù hợp nhất là gì?
+A. Viêm khớp vai
+B. Thoát vị đĩa đệm cột sống cổ
+C. U Pancoast xâm lấn đám rối cánh tay và hạch sao
+D. Thuyên tắc động mạch phổi
+Đáp án: C
+Giải thích: Đây là bệnh cảnh kinh điển của hội chứng Pancoast. Một khối u ở đỉnh phổi (u Pancoast) có vị trí giải phẫu đặc biệt, liên quan chặt chẽ với các cấu trúc ở nền cổ. Sự xâm lấn của khối u vào đám rối thần kinh cánh tay (thân dưới, rễ C8-T1) gây đau và yếu ở vai-tay. Sự xâm lấn vào chuỗi hạch giao cảm cổ (hạch sao) gây ra hội chứng Horner (sụp mi, co đồng tử...). Đây là một ca lâm sàng tích hợp kiến thức về giải phẫu đỉnh phổi và thần kinh.
+Câu 87. Tình huống lâm sàng: Một bệnh nhân cao tuổi, tai biến mạch máu não, phải nằm bất động tại giường. Bệnh nhân xuất hiện sốt, ho khạc đờm mủ. Phim X-quang cho thấy một ổ viêm có hình hang ở phía sau của phổi phải. Vị trí có khả năng nhất của tổn thương này là ở đâu?
+A. Phân thùy sau của thùy trên phải
+B. Phân thùy trên (đỉnh) của thùy dưới phải
+C. Phân thùy đáy sau của thùy dưới phải
+D. Phân thùy trước của thùy trên phải
+Đáp án: B
+Giải thích: Bệnh nhân nằm ngửa, bất động có nguy cơ cao bị viêm phổi hít do các chất tiết từ miệng-hầu chảy ngược vào đường thở. Do tác động của trọng lực ở tư thế nằm ngửa, các chất này sẽ có xu hướng đi vào phế quản chính phải (dốc hơn) và sau đó vào nhánh phế quản đầu tiên hướng ra sau, đó chính là phế quản phân thùy trên (phân thùy VI) của thùy dưới. Đây là vị trí điển hình nhất của áp-xe phổi do hít sặc.
+Câu 88. Tình huống lâm sàng: Một bệnh nhân bị tràn dịch màng phổi lượng nhiều bên phải. Để tiến hành chọc hút dịch một cách an toàn, bác sĩ nên chọn vị trí nào sau đây?
+A. Khoang gian sườn 2, đường giữa đòn
+B. Khoang gian sườn 5, đường nách trước
+C. Khoang gian sườn 8 hoặc 9, đường nách sau hoặc giữa
+D. Ngay dưới xương sườn, để tránh bó mạch thần kinh
+Đáp án: C
+Giải thích: Thủ thuật chọc hút dịch màng phổi nhằm mục đích lấy dịch ra khỏi ngách sườn hoành. Vị trí chọc phải đủ thấp để vào được ổ dịch nhưng đủ cao để không làm tổn thương cơ hoành, gan hoặc lách. Vị trí tối ưu thường là ở khoang gian sườn 8 hoặc 9, trên đường nách sau hoặc đường nách giữa. Quan trọng là phải đi kim ở ngay bờ trên của xương sườn dưới để tránh làm tổn thương bó mạch-thần kinh gian sườn chạy ở bờ dưới của xương sườn trên.
+Câu 89. Tình huống lâm sàng: Một bệnh nhân có khối phình lớn ở cung động mạch chủ được phát hiện trên CT ngực. Bệnh nhân than phiền về việc khó thở và giọng nói bị khàn đi trong vài tuần. Sự chèn ép của khối phình vào hai cấu trúc nào giải thích rõ nhất các triệu chứng này?
+A. Thực quản và thần kinh hoành trái
+B. Khí quản và thần kinh thanh quản quặt ngược trái
+C. Phế quản chính phải và thần kinh lang thang phải
+D. Tĩnh mạch chủ trên và thần kinh hoành phải
+Đáp án: B
+Giải thích: Cung động mạch chủ có liên quan giải phẫu trực tiếp với cả khí quản và thần kinh thanh quản quặt ngược trái. Khí quản nằm ngay sau cung động mạch chủ, do đó khi cung này phình to sẽ gây chèn ép, hẹp lòng khí quản và gây khó thở. Thần kinh thanh quản quặt ngược trái vòng ngay bên dưới cung động mạch chủ, sự chèn ép vào thần kinh này sẽ gây liệt dây thanh trái và dẫn đến khàn tiếng. Đây là một ví dụ điển hình về việc một tổn thương giải phẫu gây ra nhiều triệu chứng do ảnh hưởng đến các cấu trúc lân cận.
+Câu 90. Tình huống lâm sàng: Một bé trai 2 tuổi đang chơi với đồ chơi nhỏ thì đột nhiên ho dữ dội, tím tái. Khi đưa đến bệnh viện, khám nghe phổi thấy rì rào phế nang gần như mất hoàn toàn ở một bên. Nội soi cấp cứu để gắp dị vật là cần thiết. Dị vật có khả năng cao nhất đang nằm ở đâu?
+A. Thanh quản
+B. Khí quản
+C. Phế quản chính phải
+D. Phế quản chính trái
+Đáp án: C
+Giải thích: Đây là một kịch bản kinh điển của hóc dị vật đường thở ở trẻ em. Do đặc điểm giải phẫu của phế quản chính phải (rộng hơn, ngắn hơn và dốc hơn so với bên trái), nó gần như là sự tiếp nối thẳng của khí quản. Vì vậy, hầu hết các dị vật sau khi đi qua khí quản sẽ rơi vào phế quản chính phải, gây tắc nghẽn thông khí cho toàn bộ phổi phải.
+Câu 92. Tình huống lâm sàng: Một bệnh nhân được chẩn đoán ung thư phổi. Trên phim CT, có hình ảnh các hạch bạch huyết ở góc tạo bởi khí quản và phế quản chính (hạch khí-phế quản) bị phì đại. Dẫn lưu bạch huyết từ thùy nào sau đây có khả năng cao nhất đổ về các hạch này?
+A. Thùy dưới
+B. Thùy trên
+C. Thùy giữa
+D. Cả thùy trên và thùy dưới
+Đáp án: D
+Giải thích: Các hạch khí-phế quản được chia thành nhóm trên và nhóm dưới (hạch dưới cựa). Các mạch bạch huyết từ các thùy trên thường đổ về nhóm hạch khí-phế quản trên. Các mạch từ các thùy dưới thường đổ về nhóm hạch khí-phế quản dưới. Tuy nhiên, có sự giao thoa và dẫn lưu chéo đáng kể, đặc biệt là từ phổi trái sang phải qua các hạch dưới cựa. Do đó, hạch khí-phế quản nói chung có thể nhận bạch huyết từ bất kỳ thùy nào.
+Câu 93. Tình huống lâm sàng: Một bệnh nhân nữ 45 tuổi trải qua phẫu thuật cắt thùy phải tuyến giáp. Ngay sau khi tỉnh lại, bệnh nhân nói giọng khàn và yếu. Tổn thương do phẫu thuật gây ra cho cấu trúc nào là nguyên nhân có khả năng nhất?
+A. Cơ nhẫn giáp
+B. Động mạch giáp trên
+C. Thần kinh thanh quản quặt ngược phải
+D. Dây chằng thanh âm
+Đáp án: C
+Giải thích: Thần kinh thanh quản quặt ngược phải có liên quan giải phẫu cực kỳ mật thiết với thùy phải tuyến giáp và động mạch giáp dưới. Nó chạy lên trong rãnh khí quản-thực quản, ngay phía sau tuyến giáp. Trong quá trình phẫu thuật cắt bỏ tuyến giáp, thần kinh này rất dễ bị tổn thương do kẹp, thắt nhầm, hoặc do sức căng khi bóc tách. Tổn thương thần kinh này gây liệt dây thanh cùng bên, dẫn đến khàn tiếng.
+Câu 94. Tình huống lâm sàng: Một bệnh nhân trong đơn vị hồi sức tích cực phải đặt nội khí quản và thở máy trong 3 tuần. Bệnh nhân sau đó xuất hiện tình trạng ho ra thức ăn sau khi được cho ăn qua sonde dạ dày. Biến chứng nào có khả năng đã xảy ra?
+A. Trào ngược dạ dày - thực quản
+B. Rò khí quản - thực quản 
+C. Liệt dây thanh hai bên
+D. Viêm phổi hít
+Đáp án: B
+Giải thích: Việc đặt nội khí quản kéo dài có thể gây ra biến chứng loét do tì đè. Bóng chèn (cuff) của ống nội khí quản khi được bơm quá căng sẽ gây thiếu máu cục bộ và hoại tử thành sau của khí quản (vốn là thành cơ mỏng). Đồng thời, ống sonde dạ dày cứng cũng có thể gây loét thành trước của thực quản. Hai ổ loét này có thể ăn thông vào nhau, tạo ra một lỗ rò giữa khí quản và thực quản. Điều này cho phép thức ăn từ thực quản tràn vào khí quản, gây ra triệu chứng ho sặc khi ăn và viêm phổi tái diễn.
+Câu 95. Tình huống lâm sàng: Trong phẫu thuật cắt bỏ phân thùy đáy bên (IX) của phổi trái, sau khi đã kẹp và cắt nhánh phế quản và động mạch đi vào trung tâm phân thùy, phẫu thuật viên sẽ phát triển mặt phẳng phẫu thuật dọc theo các tĩnh mạch gian phân thùy. Các tĩnh mạch này là nhánh của tĩnh mạch nào?
+A. Tĩnh mạch phổi trên trái
+B. Tĩnh mạch phổi dưới trái
+C. Tĩnh mạch đơn
+D. Tĩnh mạch bán đơn
+Đáp án: B
+Giải thích: Phân thùy đáy bên (IX) thuộc thùy dưới của phổi trái. Toàn bộ thùy dưới trái được dẫn lưu máu bởi tĩnh mạch phổi dưới trái. Các tĩnh mạch gian phân thùy mà phẫu thuật viên dùng làm mốc giải phẫu để bóc tách phân thùy IX là các nhánh ngoại vi sẽ hợp lại để tạo thành tĩnh mạch phổi dưới trái. Việc nhận biết và đi theo đúng mặt phẳng này giúp bảo tồn các phân thùy lân cận.
+Câu 96. Tình huống lâm sàng: Phim X-quang ngực của một bệnh nhân suy tim sung huyết cho thấy hình ảnh mờ ở góc sườn hoành hai bên, với đường cong lõm lên trên. Hiện tượng này được giải thích là do sự tích tụ dịch ở đâu?
+A. Trong nhu mô phổi
+B. Trong các phế quản
+C. Trong trung thất
+D. Trong các ngách sườn hoành của khoang màng phổi
+Đáp án: D
+Giải thích: Suy tim sung huyết làm tăng áp lực thủy tĩnh trong các mao mạch, dẫn đến sự thoát dịch vào các khoang của cơ thể, bao gồm cả khoang màng phổi, gây tràn dịch màng phổi. Do trọng lực, dịch sẽ đọng ở nơi thấp nhất là ngách sườn hoành. Hình ảnh đường cong lõm lên trên (dấu hiệu meniscus) là hình ảnh đặc trưng của tràn dịch màng phổi tự do trên phim X-quang đứng.
+Câu 97. Tình huống lâm sàng: Một thanh niên cao, gầy, đột ngột cảm thấy đau ngực dữ dội bên phải và khó thở. Phim X-quang cho thấy phổi phải bị xẹp một phần, và có một khoảng sáng vô mạch giữa lá thành và lá tạng màng phổi. Đây là hình ảnh của bệnh lý gì?
+A. Nhồi máu phổi
+B. Viêm màng phổi
+C. Tràn khí màng phổi tự phát
+D. Vỡ cơ hoành
+Đáp án: C
+Giải thích: Tràn khí màng phổi tự phát nguyên phát thường xảy ra ở nam giới trẻ, cao, gầy, do sự vỡ của các bóng khí nhỏ ở gần đỉnh phổi. Sự vỡ này tạo ra một lỗ thông giữa phế nang và khoang màng phổi, làm không khí thoát ra ngoài gây xẹp phổi. Các dấu hiệu lâm sàng (đau ngực đột ngột, khó thở) và X-quang (phổi xẹp, khoang sáng vô mạch) là rất điển hình.
+Câu 98. Tình huống lâm sàng: Một bệnh nhân được chọc dò màng phổi để chẩn đoán. Kết quả phân tích dịch cho thấy có hàm lượng chất dưỡng chấp cao. Chẩn đoán có khả năng nhất là gì?
+A. Tràn mủ màng phổi 
+B. Tràn máu màng phổi 
+C. Tràn dịch màng phổi do ung thư
+D. Tràn dưỡng chấp màng phổi 
+Đáp án: D
+Giải thích: Tràn dưỡng chấp màng phổi là một tình trạng hiếm gặp, xảy ra do sự tổn thương của ống ngực, ống bạch huyết lớn nhất cơ thể. Ống ngực dẫn lưu dưỡng chấp (một chất lỏng giàu lipid và protein được hấp thu từ ruột) từ bụng lên cổ. Tổn thương ống ngực (do chấn thương, phẫu thuật hoặc khối u) sẽ làm dưỡng chấp rò rỉ vào khoang màng phổi. Việc xác định có dưỡng chấp trong dịch màng phổi là tiêu chuẩn chẩn đoán.
+Câu 99. Tình huống lâm sàng: Một bệnh nhân bị viêm màng phổi ở phần màng phổi trung thất bên trái. Bệnh nhân có thể cảm thấy đau ở đâu?
+A. Đau nhói, khu trú ở thành ngực bên trái
+B. Đau lan ra sau lưng
+C. Đau ở vùng thượng vị
+D. Đau ở vùng cổ và vai trái
+Đáp án: D
+Giải thích: Màng phổi trung thất (cũng như phần trung tâm của màng phổi hoành) được chi phối cảm giác bởi thần kinh hoành (C3-C5). Do đó, cơn đau phát sinh từ vùng này sẽ được quy chiếu đến các vùng da cũng được chi phối bởi các rễ thần kinh C3-C5, đó là vùng cổ dưới và đỉnh vai. Ngược lại, đau từ màng phổi sườn (do thần kinh gian sườn chi phối) sẽ là đau khu trú tại thành ngực.
+Câu 100. Tình huống lâm sàng: Trong một ca mở khí quản cấp cứu cho một bé trai 1 tuổi, phẫu thuật viên rạch da quá thấp, ở ngay trên hõm ức. Một tai biến chảy máu ồ ạt, khó kiểm soát có thể xảy ra do làm tổn thương cấu trúc nào?
+A. Cung tĩnh mạch cảnh
+B. Động mạch giáp đơn
+C. Động mạch cánh tay đầu
+D. Eo tuyến giáp
+Đáp án: C
+Giải thích: Một đặc điểm giải phẫu quan trọng và nguy hiểm ở trẻ nhỏ là động mạch cánh tay đầu thường bắt chéo trước khí quản ở vị trí rất cao, đôi khi ngay sau hõm ức. Một đường rạch mở khí quản quá thấp ở trẻ em có nguy cơ rất cao làm rách động mạch lớn này, gây ra chảy máu thảm khốc và thường dẫn đến tử vong. Đây là một trong những lý do tại sao mở khí quản ở trẻ em là một thủ thuật đòi hỏi sự chính xác và kinh nghiệm cao.
+        `;
+
+        function parseQuizData(text) {
+            const lines = text.split('\n').map(l => l.trim()).filter(l => l);
+            const questions = [];
+            let currentQ = null;
+            let skipMode = true;
+
+            lines.forEach(line => {
+                const isOptionA = line.match(/^A[\.\)]\s*(.*)/i);
+                const isOptionB = line.match(/^B[\.\)]\s*(.*)/i);
+                const isOptionC = line.match(/^C[\.\)]\s*(.*)/i);
+                const isOptionD = line.match(/^D[\.\)]\s*(.*)/i);
+                const isAnswer = line.match(/^Đáp án(?: đúng)?:\s*([A-D])/i);
+                const isQuestionHeader = line.match(/^Câu\s*(\d+)[^\.\:]*[\.\:]?\s*(.*)/i);
+
+                if (isQuestionHeader) {
+                    skipMode = false;
+                    let id = isQuestionHeader[1];
+                    let textPart = isQuestionHeader[2] || '';
+                    currentQ = { id: id, question: textPart, options: {}, answer: '' };
+                } else if (isAnswer) {
+                    if (currentQ) {
+                        currentQ.answer = isAnswer[1].toUpperCase();
+                        questions.push(currentQ);
+                        currentQ = null;
+                        skipMode = true; 
+                    }
+                } else if (!skipMode && currentQ) {
+                    if (isOptionA) currentQ.options['A'] = isOptionA[1].trim();
+                    else if (isOptionB) currentQ.options['B'] = isOptionB[1].trim();
+                    else if (isOptionC) currentQ.options['C'] = isOptionC[1].trim();
+                    else if (isOptionD) currentQ.options['D'] = isOptionD[1].trim();
+                    else if (!line.match(/^(CÂU HỎI TRẮC NGHIỆM|TEAMDRCAT|Tài liệu|Phần|Mục|Bảng|\[\.\.\.)/i)) {
+                        currentQ.question += (currentQ.question ? ' ' : '') + line;
+                    }
+                }
+            });
+            return questions;
+        }
+
+        function App() {
+            const [appState, setAppState] = useState('intro');
+            const [questions, setQuestions] = useState([]);
+            const [currentIndex, setCurrentIndex] = useState(0);
+            const [answers, setAnswers] = useState({});
+            const [flagged, setFlagged] = useState(new Set());
+            const [timeRemaining, setTimeRemaining] = useState(90 * 60); 
+            const [showMatrix, setShowMatrix] = useState(false);
+            const [isPaused, setIsPaused] = useState(false);
+            
+            const scrollContainerRef = useRef(null);
+
+            useEffect(() => {
+                setQuestions(parseQuizData(rawQuizData));
+            }, []);
+
+            useEffect(() => {
+                if (appState === 'result' && scrollContainerRef.current) {
+                    scrollContainerRef.current.scrollTo({ top: 0, behavior: 'smooth' });
+                }
+            }, [appState]);
+
+            useEffect(() => {
+                let timer;
+                if (appState === 'quiz' && !isPaused && timeRemaining > 0) {
+                    timer = setInterval(() => setTimeRemaining(p => p - 1), 1000);
+                } else if (timeRemaining <= 0 && appState === 'quiz') {
+                    setAppState('result');
+                }
+                return () => clearInterval(timer);
+            }, [appState, timeRemaining, isPaused]);
+
+            const formatTime = (seconds) => {
+                const h = Math.floor(seconds / 3600);
+                const m = Math.floor((seconds % 3600) / 60);
+                const s = seconds % 60;
+                if (h > 0) return `${h}:${m.toString().padStart(2, '0')}:${s.toString().padStart(2, '0')}`;
+                return `${m.toString().padStart(2, '0')}:${s.toString().padStart(2, '0')}`;
+            };
+
+            const startQuiz = () => {
+                setAppState('quiz');
+                setAnswers({});
+                setFlagged(new Set());
+                setTimeRemaining(90 * 60);
+                setCurrentIndex(0);
+                setIsPaused(false);
+            };
+
+            const restartQuiz = () => {
+                setAppState('intro');
+                setAnswers({});
+                setFlagged(new Set());
+                setTimeRemaining(90 * 60);
+                setCurrentIndex(0);
+                setShowMatrix(false);
+                if (scrollContainerRef.current) {
+                    scrollContainerRef.current.scrollTo({ top: 0 });
+                }
+            };
+
+            const togglePause = () => { if (appState === 'quiz') setIsPaused(!isPaused); };
+
+            const handleSelectAnswer = (key) => {
+                if (answers[currentIndex] || appState !== 'quiz' || isPaused) return;
+                setAnswers(prev => ({ ...prev, [currentIndex]: key }));
+            };
+
+            const toggleFlag = () => {
+                const newFlagged = new Set(flagged);
+                if (newFlagged.has(currentIndex)) newFlagged.delete(currentIndex);
+                else newFlagged.add(currentIndex);
+                setFlagged(newFlagged);
+            };
+
+            const calculateScore = () => questions.reduce((acc, q, i) => (answers[i] === q.answer ? acc + 1 : acc), 0);
+
+            const getEncouragement = () => {
+                if(questions.length === 0) return null;
+                const score = calculateScore();
+                const percent = score / questions.length;
+                if (percent >= 0.9) return { title: "Hô Hấp Hoàn Hảo!", text: "Xuất sắc! Bạn đã nắm vững từng phân thùy phổi và phế quản. Kiến thức của bạn tràn đầy oxy!", icon: "fa-lungs", color: "text-blue-600 bg-blue-50 border-blue-200" };
+                if (percent >= 0.7) return { title: "Thông Khí Ổn Định!", text: "Bạn đã làm rất tốt! Chỉ cần ôn lại một chút về các rãnh màng phổi và rốn phổi là bạn sẽ đạt điểm tuyệt đối.", icon: "fa-stethoscope", color: "text-indigo-500 bg-indigo-50 border-indigo-200" };
+                if (percent >= 0.5) return { title: "Coi Chừng Xẹp Phổi!", text: "Giải phẫu lồng ngực và hô hấp khá phức tạp. Hãy cố gắng xem lại bản đồ các thùy phổi nhé!", icon: "fa-book-medical", color: "text-orange-500 bg-orange-50 border-orange-200" };
+                return { title: "Cần 'Thở Oxy' Gấp!", text: "Đừng nản chí! Hãy đọc kỹ giải thích trong tài liệu gốc để khơi thông lại hệ thống kiến thức và làm lại nhé!", icon: "fa-notes-medical", color: "text-red-500 bg-red-50 border-red-200" };
+            };
+
+            if (appState === 'intro') {
+                return (
+                    <div className="min-h-screen bg-slate-50 flex flex-col items-center justify-center p-4">
+                        <div className="max-w-2xl w-full bg-white rounded-3xl shadow-2xl overflow-hidden border border-slate-100">
+                            <div className="bg-blue-600 p-10 flex flex-col items-center text-white text-center">
+                                <div className="bg-white/20 p-5 rounded-full mb-5 shadow-inner"><i className="fa-solid fa-lungs text-5xl text-white"></i></div>
+                                <h1 className="text-3xl md:text-4xl font-extrabold uppercase tracking-tight mb-2">Giải Phẫu Khí Phế Quản - Phổi</h1>
+                                <p className="text-blue-100 text-lg font-medium opacity-90 tracking-wide">TÀI LIỆU ĐƯỢC BIÊN SOẠN BỞI TEAMDRCAT</p>
+                            </div>
+                            <div className="p-10">
+                                <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                                    <div className="flex items-center gap-4 bg-slate-50 p-5 rounded-2xl border border-slate-100 shadow-sm">
+                                        <div className="bg-cyan-100 p-3 rounded-xl text-cyan-600"><i className="fa-solid fa-list-check text-2xl"></i></div>
+                                        <div><p className="text-xs text-slate-400 font-bold uppercase">Tổng câu hỏi</p><p className="text-2xl font-black text-slate-800">{questions.length}</p></div>
+                                    </div>
+                                    <div className="flex items-center gap-4 bg-slate-50 p-5 rounded-2xl border border-slate-100 shadow-sm">
+                                        <div className="bg-orange-100 p-3 rounded-xl text-orange-600"><i className="fa-regular fa-clock text-2xl"></i></div>
+                                        <div><p className="text-xs text-slate-400 font-bold uppercase">Thời gian</p><p className="text-2xl font-black text-slate-800">90 Phút</p></div>
+                                    </div>
+                                </div>
+                                <div className="bg-blue-50 rounded-2xl p-6 mb-10 border border-blue-100 flex items-start gap-4 text-blue-800">
+                                    <i className="fa-solid fa-circle-exclamation shrink-0 mt-1 text-xl"></i>
+                                    <div className="text-sm leading-relaxed">
+                                        <p className="font-bold mb-1">Hướng dẫn làm bài:</p>
+                                        <ul className="list-disc pl-5 space-y-1">
+                                            <li>Kết quả đúng/sai sẽ hiển thị <strong className="text-blue-700">ngay lập tức</strong> khi chọn.</li>
+                                            <li>Khi đã chọn, bạn <strong className="text-blue-700">không thể thay đổi</strong> đáp án của câu đó.</li>
+                                            <li>Sử dụng nút <strong className="text-blue-700">Đánh dấu cờ</strong> để lưu lại những câu khó.</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <button onClick={startQuiz} className="w-full bg-blue-600 hover:bg-blue-700 text-white text-xl font-bold py-5 rounded-2xl transition-all shadow-lg hover:shadow-blue-600/40 flex items-center justify-center gap-3 uppercase tracking-wide">
+                                    <i className="fa-solid fa-play text-xl"></i> Bắt đầu làm bài
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                );
+            }
+
+            const currentQ = questions[currentIndex];
+            const hasAnsweredCurrent = !!answers[currentIndex];
+            const msg = getEncouragement();
+
+            return (
+                <div className="min-h-screen bg-slate-50 flex flex-col md:flex-row">
+                    {showMatrix && <div className="fixed inset-0 bg-slate-900/60 z-20 md:hidden backdrop-blur-sm" onClick={() => setShowMatrix(false)}></div>}
+                    
+                    <aside className={`fixed md:sticky top-0 right-0 h-screen w-[360px] md:w-[450px] bg-white border-l border-slate-200 z-30 flex flex-col transition-transform duration-300 ${showMatrix ? 'translate-x-0' : 'translate-x-full md:translate-x-0'} md:order-2 shadow-2xl md:shadow-none`}>
+                        <div className="p-6 border-b flex justify-between items-center bg-white sticky top-0">
+                            <h2 className="font-black text-slate-800 flex items-center gap-2 uppercase tracking-tighter text-lg"><i className="fa-solid fa-book-open text-xl text-blue-600"></i> Danh sách câu hỏi</h2>
+                            <button className="md:hidden text-slate-400 p-2 bg-slate-100 rounded-full hover:bg-slate-200 transition-colors" onClick={() => setShowMatrix(false)}><i className="fa-solid fa-xmark text-xl"></i></button>
+                        </div>
+                        <div className="flex-1 overflow-y-auto p-6 custom-scrollbar grid grid-cols-6 gap-3 content-start">
+                            {questions.map((q, i) => {
+                                let style = "bg-slate-50 text-slate-400 border-slate-200";
+                                if (!!answers[i]) style = answers[i] === questions[i].answer ? "bg-emerald-100 text-emerald-700 border-emerald-300" : "bg-red-100 text-red-700 border-red-300";
+                                if (currentIndex === i && appState !== 'review') style += " ring-2 ring-blue-500 ring-offset-2";
+                                if (flagged.has(i)) style += " !border-orange-400 !bg-orange-50 text-orange-600";
+                                return (
+                                    <button key={i} onClick={() => { if (appState === 'review') { document.getElementById(`review-q-${i}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' }); } else { setCurrentIndex(i); } if(window.innerWidth < 768) setShowMatrix(false); }} className={`h-12 w-full rounded-xl text-sm font-extrabold border-2 transition-all relative flex items-center justify-center hover:brightness-95 ${style}`}>
+                                        {i + 1}
+                                        {flagged.has(i) && <div className="absolute -top-1.5 -right-1.5 w-3.5 h-3.5 bg-orange-500 rounded-full border-2 border-white shadow-sm"></div>}
+                                    </button>
+                                );
+                            })}
+                        </div>
+                        <div className="p-6 border-t bg-slate-50">
+                            {appState === 'quiz' ? (
+                                <button onClick={() => setAppState('result')} className="w-full bg-slate-900 text-white font-bold py-4 rounded-xl shadow-lg flex items-center justify-center gap-2 uppercase tracking-wider hover:bg-slate-800 transition-colors"><i className="fa-solid fa-paper-plane text-lg"></i> Nộp bài</button>
+                            ) : appState === 'review' ? (
+                                <button onClick={() => setAppState('result')} className="w-full bg-slate-900 text-white font-bold py-4 rounded-xl shadow-lg flex items-center justify-center gap-2 uppercase tracking-wider hover:bg-slate-800 transition-colors"><i className="fa-solid fa-arrow-left text-lg"></i> Về bảng điểm</button>
+                            ) : (
+                                <button onClick={restartQuiz} className="w-full bg-blue-600 text-white font-bold py-4 rounded-xl flex items-center justify-center gap-2 hover:bg-blue-700 transition-colors"><i className="fa-solid fa-rotate-right text-lg"></i> Làm lại từ đầu</button>
+                            )}
+                        </div>
+                    </aside>
+
+                    <main className="flex-1 flex flex-col h-screen md:order-1 overflow-hidden">
+                        <header className="bg-white border-b px-6 py-4 flex items-center justify-between sticky top-0 z-10 shadow-sm">
+                            <div className="flex items-center gap-4">
+                                <div className="w-12 h-12 bg-blue-600 rounded-2xl flex items-center justify-center text-white shadow-lg shadow-blue-200"><i className="fa-solid fa-lungs text-2xl"></i></div>
+                                <div className="hidden sm:block"><h1 className="text-sm font-black text-slate-800 uppercase tracking-tight">Khí Phế Quản - Phổi</h1><p className="text-[11px] text-slate-400 font-bold uppercase tracking-widest">Tài liệu bởi TeamDrCat</p></div>
+                            </div>
+                            <div className="flex items-center gap-4">
+                                {appState === 'quiz' && (
+                                    <React.Fragment>
+                                        <div className={`px-5 py-2.5 rounded-2xl font-mono text-xl font-black border-2 flex items-center gap-2 ${timeRemaining < 300 ? 'bg-red-50 border-red-200 text-red-600 animate-pulse' : 'bg-slate-50 border-slate-200 text-slate-700'}`}>
+                                            <i className="fa-regular fa-clock text-xl"></i> {formatTime(timeRemaining)}
+                                        </div>
+                                        <button onClick={togglePause} className="p-3 bg-slate-100 rounded-2xl hover:bg-slate-200 transition-colors text-blue-600">
+                                            {isPaused ? <i className="fa-solid fa-play text-xl"></i> : <i className="fa-solid fa-pause text-xl"></i>}
+                                        </button>
+                                    </React.Fragment>
+                                )}
+                                {appState === 'review' && <div className="px-5 py-2.5 rounded-2xl font-bold bg-orange-100 text-orange-700 flex items-center gap-2"><i className="fa-solid fa-eye text-lg"></i> <span className="hidden sm:inline">Chế độ xem lại</span></div>}
+                                <button className="md:hidden bg-blue-50 text-blue-600 px-4 py-3 font-bold rounded-2xl flex items-center gap-2" onClick={() => setShowMatrix(true)}><i className="fa-solid fa-bars text-lg"></i></button>
+                            </div>
+                        </header>
+
+                        <div ref={scrollContainerRef} className="flex-1 overflow-y-auto p-4 md:p-8 custom-scrollbar">
+                            <div className="max-w-4xl mx-auto w-full pb-8">
+                                {isPaused ? (
+                                    <div className="bg-white rounded-3xl p-16 text-center shadow-xl border border-slate-100 animate-in fade-in zoom-in duration-300 mt-10">
+                                        <div className="w-24 h-24 bg-blue-50 text-blue-600 rounded-full flex items-center justify-center mx-auto mb-8"><i className="fa-solid fa-pause text-5xl"></i></div>
+                                        <h2 className="text-3xl font-black text-slate-800 mb-4">Bài thi đang tạm dừng</h2>
+                                        <button onClick={togglePause} className="bg-blue-600 text-white px-12 py-4 rounded-2xl font-bold text-xl shadow-lg shadow-blue-200 hover:bg-blue-700 transition-all">Tiếp tục ngay</button>
+                                    </div>
+                                ) : appState === 'result' ? (
+                                    <div className="space-y-8 animate-in slide-in-from-bottom-8 duration-500 mt-4">
+                                        <div className="bg-white p-10 md:p-12 rounded-[2rem] text-center shadow-xl border border-slate-100 relative overflow-hidden">
+                                            <div className="absolute top-0 left-0 w-full h-2 bg-emerald-500"></div>
+                                            <div className="w-24 h-24 bg-emerald-500 text-white rounded-full flex items-center justify-center text-5xl mx-auto mb-6 shadow-lg border-4 border-emerald-50"><i className="fa-solid fa-shield-halved text-4xl"></i></div>
+                                            <h2 className="text-3xl font-black text-slate-800 mb-6">Hoàn thành bài test!</h2>
+                                            {msg && <div className={`p-6 rounded-2xl border mb-8 flex flex-col items-center gap-2 ${msg.color}`}><i className={`fa-solid ${msg.icon} text-4xl mb-1 opacity-80`}></i><h3 className="text-xl font-black uppercase tracking-wide">{msg.title}</h3><p className="text-base font-medium opacity-90 max-w-lg">{msg.text}</p></div>}
+                                            <div className="flex flex-col items-center gap-1 mb-8"><div className="flex items-baseline gap-2"><span className="text-7xl font-black text-slate-900 tracking-tighter">{calculateScore()}</span><span className="text-2xl font-bold text-slate-300">/ {questions.length}</span></div><p className="text-slate-400 font-bold uppercase tracking-widest text-xs">Điểm số của bạn</p></div>
+                                            <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mb-10">
+                                                <div className="bg-emerald-50 p-3 rounded-xl border border-emerald-100"><p className="text-[10px] font-black text-emerald-600 uppercase mb-1">Đúng</p><p className="text-xl font-black text-emerald-700">{calculateScore()}</p></div>
+                                                <div className="bg-red-50 p-3 rounded-xl border border-red-100"><p className="text-[10px] font-black text-red-600 uppercase mb-1">Sai</p><p className="text-xl font-black text-red-700">{Object.keys(answers).length - calculateScore()}</p></div>
+                                                <div className="bg-slate-50 p-3 rounded-xl border border-slate-100"><p className="text-[10px] font-black text-slate-400 uppercase mb-1">Bỏ qua</p><p className="text-xl font-black text-slate-500">{questions.length - Object.keys(answers).length}</p></div>
+                                                <div className="bg-blue-50 p-3 rounded-xl border border-blue-100"><p className="text-[10px] font-black text-blue-600 uppercase mb-1">Cờ</p><p className="text-xl font-black text-blue-700">{flagged.size}</p></div>
+                                            </div>
+                                            <button onClick={restartQuiz} className="w-full bg-slate-900 hover:bg-slate-800 text-white text-lg font-bold py-4 rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg hover:shadow-slate-500/30 uppercase tracking-wide mb-3"><i className="fa-solid fa-rotate-right text-xl"></i> Làm lại bài test</button>
+                                            <button onClick={() => { setAppState('review'); setCurrentIndex(0); }} className="w-full bg-blue-100 hover:bg-blue-200 text-blue-700 text-lg font-bold py-4 rounded-xl flex items-center justify-center gap-2 transition-all uppercase tracking-wide"><i className="fa-solid fa-eye text-xl"></i> Xem lại bài làm</button>
+                                        </div>
+                                    </div>
+                                ) : appState === 'review' ? (
+                                    <div className="space-y-6 animate-in fade-in duration-300">
+                                        <div className="bg-orange-50 p-4 rounded-2xl border border-orange-200 flex items-center justify-between shadow-sm sticky top-0 z-20"><h2 className="text-lg font-black text-orange-800 uppercase tracking-tight"><i className="fa-solid fa-list-check mr-2"></i> Danh sách tất cả câu hỏi</h2></div>
+                                        {questions.length > 0 ? questions.map((q, index) => {
+                                            const isSelected = !!answers[index];
+                                            const isCorrect = answers[index] === q.answer;
+                                            return (
+                                                <div key={index} id={`review-q-${index}`} className={`bg-white rounded-[1.5rem] shadow-sm border-2 p-6 md:p-8 relative overflow-hidden ${isSelected ? (isCorrect ? 'border-emerald-200' : 'border-red-200') : 'border-slate-200'}`}>
+                                                    <div className="flex justify-between items-center mb-6">
+                                                        <div className="flex items-center gap-3">
+                                                            <span className={`px-4 py-1.5 rounded-lg text-xs font-black uppercase tracking-widest text-white shadow-sm ${isSelected ? (isCorrect ? 'bg-emerald-500' : 'bg-red-500') : 'bg-slate-400'}`}>Câu {q.id}</span>
+                                                            {isSelected ? (isCorrect ? <span className="text-emerald-600 font-bold text-sm"><i className="fa-solid fa-check mr-1"></i>Đúng</span> : <span className="text-red-600 font-bold text-sm"><i className="fa-solid fa-xmark mr-1"></i>Sai</span>) : <span className="text-slate-500 font-bold text-sm"><i className="fa-solid fa-minus mr-1"></i>Chưa trả lời</span>}
+                                                        </div>
+                                                    </div>
+                                                    <h3 className="text-lg md:text-xl font-bold text-slate-800 leading-snug mb-6">{q.question}</h3>
+                                                    <div className="grid gap-3">
+                                                        {['A', 'B', 'C', 'D'].map(key => {
+                                                            const label = q.options[key];
+                                                            if (!label) return null;
+                                                            const isUserChoice = answers[index] === key;
+                                                            const isCorrectOption = q.answer === key;
+                                                            let stateStyle = "border-slate-200 bg-slate-50 text-slate-500 opacity-70 grayscale";
+                                                            if (isCorrectOption) stateStyle = "bg-emerald-50 border-emerald-500 text-emerald-800 shadow-sm ring-1 ring-emerald-500";
+                                                            else if (isUserChoice) stateStyle = "bg-red-50 border-red-500 text-red-800 shadow-sm";
+                                                            return (
+                                                                <div key={key} className={`w-full p-4 rounded-xl border-2 text-left flex items-center gap-4 relative ${stateStyle}`}>
+                                                                    <span className={`w-8 h-8 rounded-lg flex items-center justify-center font-bold text-base shrink-0 ${isCorrectOption ? 'bg-emerald-500 text-white border-emerald-500' : isUserChoice ? 'bg-red-500 text-white border-red-500' : 'bg-white text-slate-500 border-2 border-slate-200'}`}>{key}</span>
+                                                                    <span className="text-base font-medium leading-normal flex-1 pr-8">{label}</span>
+                                                                    {isCorrectOption && <i className="fa-solid fa-circle-check text-2xl text-emerald-500 absolute right-4 top-1/2 -translate-y-1/2"></i>}
+                                                                    {isUserChoice && !isCorrectOption && <i className="fa-solid fa-circle-xmark text-2xl text-red-500 absolute right-4 top-1/2 -translate-y-1/2"></i>}
+                                                                </div>
+                                                            );
+                                                        })}
+                                                    </div>
+                                                </div>
+                                            );
+                                        }) : (
+                                            <div className="bg-red-50 text-red-600 p-8 rounded-2xl text-center border-2 border-red-200">
+                                                <i className="fa-solid fa-triangle-exclamation text-4xl mb-3"></i>
+                                                <h3 className="text-xl font-bold">Chưa có dữ liệu câu hỏi</h3>
+                                                <p className="mt-2">Vui lòng dán toàn bộ nội dung file Word vào biến <b>rawQuizData</b> trong mã nguồn.</p>
+                                            </div>
+                                        )}
+                                    </div>
+                                ) : (
+                                    <div className="space-y-4">
+                                        {questions.length > 0 ? (
+                                            <div className="bg-white rounded-[1.5rem] shadow-sm border border-slate-200 p-6 md:p-8 relative overflow-hidden">
+                                                <div className="flex justify-between items-center mb-6">
+                                                    <div className="flex items-center gap-2">
+                                                        <span className="bg-blue-600 text-white px-4 py-1.5 rounded-lg text-xs font-black uppercase tracking-widest shadow-sm">Câu {currentQ?.id}</span>
+                                                        <span className="text-slate-400 font-bold text-xs tracking-widest uppercase">/ {questions.length}</span>
+                                                    </div>
+                                                    <button onClick={toggleFlag} className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold border ${flagged.has(currentIndex) ? 'bg-orange-50 border-orange-400 text-orange-600' : 'bg-white border-slate-200 text-slate-400 hover:text-slate-600'}`}><i className="fa-solid fa-flag text-sm"></i><span className="hidden sm:inline">Đánh dấu</span></button>
+                                                </div>
+                                                <h3 className="text-lg md:text-xl font-bold text-slate-800 leading-snug mb-6">{currentQ?.question}</h3>
+                                                <div className="grid gap-3">
+                                                    {['A', 'B', 'C', 'D'].map(key => {
+                                                        const label = currentQ?.options[key];
+                                                        if (!label) return null;
+                                                        const isSelected = answers[currentIndex] === key;
+                                                        const isCorrect = currentQ.answer === key;
+                                                        const showAnswerState = hasAnsweredCurrent;
+                                                        let stateStyle = "border-slate-200 bg-white hover:border-blue-300 hover:bg-blue-50/50";
+                                                        if (showAnswerState) {
+                                                            if (isCorrect) stateStyle = "bg-emerald-50 border-emerald-500 text-emerald-800 shadow-sm";
+                                                            else if (isSelected) stateStyle = "bg-red-50 border-red-500 text-red-800 shadow-sm";
+                                                            else stateStyle = "opacity-50 border-slate-100 bg-slate-50 grayscale";
+                                                        }
+                                                        return (
+                                                            <button key={key} onClick={() => handleSelectAnswer(key)} disabled={showAnswerState} className={`group w-full p-4 rounded-xl border-2 text-left flex items-center gap-4 option-transition relative ${stateStyle}`}>
+                                                                <span className={`w-8 h-8 rounded-lg flex items-center justify-center font-bold text-base shrink-0 transition-all ${showAnswerState ? (isCorrect ? 'bg-emerald-500 text-white border-emerald-500' : isSelected ? 'bg-red-500 text-white border-red-500' : 'bg-slate-200 text-slate-400 border-slate-200') : 'bg-white text-slate-500 border-2 border-slate-200 group-hover:bg-blue-600 group-hover:text-white group-hover:border-blue-600'}`}>{key}</span>
+                                                                <span className="text-base font-medium leading-normal flex-1 pr-8">{label}</span>
+                                                                {showAnswerState && isCorrect && <i className="fa-solid fa-circle-check text-2xl text-emerald-500 absolute right-4 top-1/2 -translate-y-1/2"></i>}
+                                                                {showAnswerState && isSelected && !isCorrect && <i className="fa-solid fa-circle-xmark text-2xl text-red-500 absolute right-4 top-1/2 -translate-y-1/2"></i>}
+                                                            </button>
+                                                        );
+                                                    })}
+                                                </div>
+                                            </div>
+                                        ) : (
+                                            <div className="bg-red-50 text-red-600 p-8 rounded-2xl text-center border-2 border-red-200 mt-10">
+                                                <i className="fa-solid fa-triangle-exclamation text-4xl mb-3"></i>
+                                                <h3 className="text-xl font-bold">Chưa có dữ liệu câu hỏi</h3>
+                                                <p className="mt-2">Đang nạp dữ liệu. Vui lòng kiểm tra mã nguồn (index.html) xem biến <b>rawQuizData</b> đã được nạp chưa.</p>
+                                            </div>
+                                        )}
+
+                                        {questions.length > 0 && (
+                                            <div className="flex items-center justify-between gap-4 pt-4 pb-20 md:pb-4">
+                                                <button onClick={() => setCurrentIndex(p => Math.max(0, p - 1))} disabled={currentIndex === 0} className="flex-1 bg-white border border-slate-200 px-6 py-3.5 rounded-xl font-bold text-slate-500 hover:text-slate-800 disabled:opacity-0 transition-all flex items-center justify-center gap-2 uppercase tracking-wide text-xs"><i className="fa-solid fa-chevron-left text-sm"></i> <span className="hidden sm:inline">Câu trước</span></button>
+                                                <button onClick={() => setCurrentIndex(p => Math.min(questions.length - 1, p + 1))} disabled={currentIndex === questions.length - 1} className="flex-1 bg-white border border-slate-200 px-6 py-3.5 rounded-xl font-bold text-slate-800 hover:bg-slate-50 hover:border-slate-300 transition-all shadow-sm flex items-center justify-center gap-2 uppercase tracking-wide text-xs"><span className="hidden sm:inline">Câu tiếp</span> <i className="fa-solid fa-chevron-right text-sm"></i></button>
+                                            </div>
+                                        )}
+                                    </div>
+                                )}
+                            </div>
+                        </div>
+                    </main>
+                </div>
+            );
+        }
+
+        const root = ReactDOM.createRoot(document.getElementById('root'));
+        root.render(<App />);
+    </script>
+</body>
+</html>
